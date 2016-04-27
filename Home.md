@@ -2,7 +2,7 @@ Welcome to the guider wiki!
 
 
 
-- what is guider?
+- what is the guider?
 
 
 
