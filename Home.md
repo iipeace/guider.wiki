@@ -27,13 +27,10 @@ Welcome to the guider wiki!
 
 
 
+- function info
+![guider_functionprofiler](https://cloud.githubusercontent.com/assets/15862689/15663652/203752be-2738-11e6-9cc9-a936615dc8c1.jpg)
+
+
 
 - filepage info
-
-
-
-
-- function info
-
-
-
+toDo
