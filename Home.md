@@ -1,8 +1,8 @@
-Welcome to the guider wiki!
+Welcome to guider wiki!
 
 
 
-- what is the guider?
+- what is guider?
 
 
 
@@ -32,5 +32,5 @@ Welcome to the guider wiki!
 
 
 
-- filepage info
+- file info
 toDo
