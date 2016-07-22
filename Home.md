@@ -33,4 +33,4 @@ Welcome to guider wiki!
 
 
 - file info
-toDo
+![guider_fileprofiler](https://cloud.githubusercontent.com/assets/15862689/17049427/47be09cc-5028-11e6-828e-8c03f587b44e.jpg)
