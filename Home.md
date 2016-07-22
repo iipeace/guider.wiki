@@ -28,7 +28,7 @@ Welcome to guider wiki!
 
 
 - function info
-![guider_functionprofiler](https://cloud.githubusercontent.com/assets/15862689/15663652/203752be-2738-11e6-9cc9-a936615dc8c1.jpg)
+![guider_functionprofiler](https://cloud.githubusercontent.com/assets/15862689/17049409/3ab0988a-5028-11e6-9fab-eb5e9c70732d.jpg)
 
 
 
