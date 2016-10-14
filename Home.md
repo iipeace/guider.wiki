@@ -13,7 +13,7 @@ Welcome to guider wiki!
 
 
 - options
-'''
+>
         [mode]
                 (default) [thread mode]
                 top [top mode]
@@ -42,7 +42,7 @@ Welcome to guider wiki!
                 -q [make_taskchain]
         [common]
                 -g [filter_specificGroup:comms|tids]
-'''
+>
 
 
 
