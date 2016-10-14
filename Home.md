@@ -13,6 +13,34 @@ Welcome to guider wiki!
 
 
 - options
+        [mode]
+                (default) [thread mode]
+                top [top mode]
+                -y [system mode]
+                -f [function mode]
+                -m [file mode]
+        [record|top]
+                -s [save_traceData:dir]
+                -S [sort_output:c(pu),m(em),b(lock),w(fc)]
+                -u [run_inBackground]
+                -c [wait_forSignal]
+                -e [enable_options:i(rq)|m(em)|f(utex)|g(raph)|p(ipe)|w(arning)|t(hread)|r(eset)|d(isk)]
+                -d [disable_options:c(pu)|b(lock)]
+                -r [record_repeatData:interval,count]
+                -b [set_bufferSize:kb(record)|10b(top)]
+                -w [trace_threadDependency]
+                -t [trace_syscall:syscallNums]
+        [analysis]
+                -o [set_outputFile:dir]
+                -a [show_allInfo]
+                -i [set_interval:sec]
+                -w [show_threadDependency]
+                -p [show_preemptInfo:tids]
+                -l [input_addr2linePath:path]
+                -j [input_targetRootPath:dir]
+                -q [make_taskchain]
+        [common]
+                -g [filter_specificGroup:comms|tids]
 
 
 
