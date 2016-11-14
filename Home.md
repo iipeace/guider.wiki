@@ -69,34 +69,42 @@ Guider pursues three characteristics.
 - Mode
 
    1.  Thread mode
-   
+       ![guider_main](https://cloud.githubusercontent.com/assets/15862689/14590632/b926b1d8-053a-11e6-8020-61f1a78d0d8a.jpg)
       +  Interval Info
+          ![guider_interval](https://cloud.githubusercontent.com/assets/15862689/14590631/b91d82de-053a-11e6-811a-898eea9f8669.jpg)
       +  Graph Info
       +  IRQ Info
+          ![guider_irq](https://cloud.githubusercontent.com/assets/15862689/20255747/77924e1a-aa82-11e6-8c04-75f5c9aac883.jpg)
       +  Syscall Info
+          ![guider_syscall](https://cloud.githubusercontent.com/assets/15862689/20255853/3f2bc7bc-aa83-11e6-9797-bf2c97b9296c.jpg)
       +  Module Info
       +  Creation Info
+          ![guider_creation](https://cloud.githubusercontent.com/assets/15862689/20255890/889ea4aa-aa83-11e6-84d5-de2561503be5.jpg)
       +  Preemption Info
       +  Dependency Info
 
 
 
    2.  Function mode
-
+       ![guider_func_thread](https://cloud.githubusercontent.com/assets/15862689/20256055/7bf0bf3a-aa84-11e6-9723-cacf450afcee.jpg)
       +  CPU Info
+          ![guider_func_cpu](https://cloud.githubusercontent.com/assets/15862689/20256058/7bf569b8-aa84-11e6-80e2-fc46beb5e7ad.jpg)
       +  Mem Info
+          ![guider_func_mem](https://cloud.githubusercontent.com/assets/15862689/20256057/7bf131ae-aa84-11e6-94d9-8db23a4c94ce.jpg)
       +  Heap Info
+          
       +  Block Info
+          ![guider_func_block](https://cloud.githubusercontent.com/assets/15862689/20256056/7bf12696-aa84-11e6-9ee5-6bed7244f030.jpg)
 
 
    3.  Top mode
-
+       ![guider_top](https://cloud.githubusercontent.com/assets/15862689/20255827/f9f45b1e-aa82-11e6-8a96-d7aeac2aafda.jpg)
 
 
    4.  File mode
-
+       ![guider_fileprofiler](https://cloud.githubusercontent.com/assets/15862689/17049427/47be09cc-5028-11e6-828e-8c03f587b44e.jpg)
 
 
    5.  System mode
-
+       
 
