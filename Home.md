@@ -14,36 +14,43 @@ Welcome to guider wiki!
 
 - options
 >
-        [mode]
-                    [thread mode]
-                top [top mode]
-                -y  [system mode]
-                -f  [function mode]
-                -m  [file mode]
-        [record|top]
-                -s [save_traceData:dir|file]
-                -S [sort_output:c(pu),m(em),b(lock),w(fc)]
-                -u [run_inBackground]
-                -c [wait_forSignal]
-                -e [enable_options:i(rq)|m(em)|f(utex)|g(raph)|p(ipe)|w(arning)|t(hread)|r(eset)|d(isk)]
-                -d [disable_options:c(pu)|b(lock)|u(user)]
-                -r [record_repeatData:interval,count]
-                -b [set_bufferSize:kb(record)|10b(top)]
-                -w [trace_threadDependency]
-                -t [trace_syscall:syscallNums]
-        [analysis]
-                -o [set_dirOfOutputFile:dir]
-                -a [show_allInfo]
-                -i [set_interval:sec]
-                -w [show_threadDependency]
-                -p [show_preemptInfo:tids]
-                -l [input_addr2linePath:path]
-                -j [input_targetRootPath:dir]
-                -q [make_taskchain]
-        [common]
-                -g [filter_specificGroup:comms|tids]
-                -A [set_arch:arm|x86|x64]
->
+[mode]
+        [thread]
+    top [top]
+    -y  [system]
+    -f  [function]
+    -F  [file]
+
+[record|top]
+    -e  [enable_optionsPerMode:bellowCharacters]
+          [top] {t(hread)|d(isk)}
+          [function] {m(em)|b(lock)|h(eap)|p(ipe)}
+          [thread] {m(em)|b(lock)|i(rq)|p(ipe)|r(eset)|g(raph)|f(utex)}
+    -d  [disable_optionsPerMode:bellowCharacters]
+          [function] {c(pu)|u(user)}
+    -s  [save_traceData:dir/file]
+    -S  [sort_output:c(pu)/m(em)/b(lock)/w(fc)]
+    -u  [run_inBackground]
+    -W  [wait_forSignal]
+    -R  [record_repeatedly:interval,count]
+    -b  [set_bufferSize:kb]
+    -D  [trace_threadDependency]
+    -t  [trace_syscall:syscalls]
+
+[analysis]
+    -o  [save_outputData:dir]
+    -a  [show_allInfo]
+    -i  [set_interval:sec]
+    -p  [show_preemptInfo:tids]
+    -l  [input_addr2linePath:file]
+    -r  [input_targetRootPath:dir]
+    -q  [make_taskchain]
+
+[common]
+    -g  [filter_specificGroup:comms|tids]
+    -A  [set_arch:arm|x86|x64]
+    -c  [set_customEvent:event:filter]
+    -v  [verbose]>
 
 
 
