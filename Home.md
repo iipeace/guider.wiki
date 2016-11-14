@@ -50,7 +50,8 @@ Welcome to guider wiki!
     -g  [filter_specificGroup:comms|tids]
     -A  [set_arch:arm|x86|x64]
     -c  [set_customEvent:event:filter]
-    -v  [verbose]>
+    -v  [verbose]
+>
 
 
 
