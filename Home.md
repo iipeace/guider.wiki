@@ -81,6 +81,9 @@ Guider pursues three characteristics.
       +  Creation Info
           ![guider_creation](https://cloud.githubusercontent.com/assets/15862689/20255890/889ea4aa-aa83-11e6-84d5-de2561503be5.jpg)
       +  Preemption Info
+          ![guider_preempt](https://cloud.githubusercontent.com/assets/15862689/20256349/443d0754-aa86-11e6-8a89-2c51080e6f14.jpg)
+      +  Signal Info
+          ![guider_signal](https://cloud.githubusercontent.com/assets/15862689/20256281/c6cd2790-aa85-11e6-82cf-9045e4147b32.jpg)
       +  Dependency Info
 
 
@@ -106,5 +109,5 @@ Guider pursues three characteristics.
 
 
    5.  System mode
-       
+       ![guider_system](https://cloud.githubusercontent.com/assets/15862689/20256282/c6f45964-aa85-11e6-9d8c-6911f4a00b49.jpg)       
 
