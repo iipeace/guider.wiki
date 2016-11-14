@@ -59,14 +59,23 @@ Welcome to guider wiki!
 
    1.  Thread mode
 ![Main Function](https://cloud.githubusercontent.com/assets/15862689/14590632/b926b1d8-053a-11e6-8020-61f1a78d0d8a.jpg)
-   1.1.  Interval Info
+   
+      +  Interval Info
 ![Interval Function](https://cloud.githubusercontent.com/assets/15862689/14590631/b91d82de-053a-11e6-811a-898eea9f8669.jpg)
+      +  Graph Info
+      +  IRQ Info
+      +  Syscall Info
+      +  Preemption Info
+      +  Dependency Info
 
 
 
    2.  Function mode
 ![guider_functionprofiler](https://cloud.githubusercontent.com/assets/15862689/17049409/3ab0988a-5028-11e6-9fab-eb5e9c70732d.jpg)
-
+      +  CPU Info
+      +  Mem Info
+      +  Heap Info
+      +  Block Info
 
 
    3.  Top mode
