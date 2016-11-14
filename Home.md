@@ -18,6 +18,13 @@ Guider pursues three characteristics.
 
 - How to use
 ``````````````````````````````````````````
+Input command as bellow to start accurate profiling (thread mode)
+# guider.py record 
+
+Input "Ctrl + c" key to finish accurate profiling (thread mode)
+
+Input command as bellow to start realtime profiling (top mode)
+$ guider.py top 
 ``````````````````````````````````````````
 
 
@@ -98,7 +105,7 @@ Guider pursues three characteristics.
       +  Mem Info
           ![guider_func_mem](https://cloud.githubusercontent.com/assets/15862689/20256057/7bf131ae-aa84-11e6-94d9-8db23a4c94ce.jpg)
       +  Heap Info
-          
+                    
       +  Block Info
           ![guider_func_block](https://cloud.githubusercontent.com/assets/15862689/20256056/7bf12696-aa84-11e6-9ee5-6bed7244f030.jpg)
 
