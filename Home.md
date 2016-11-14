@@ -117,7 +117,7 @@ $ guider.py top
           ![guider_func_mem](https://cloud.githubusercontent.com/assets/15862689/20256057/7bf131ae-aa84-11e6-94d9-8db23a4c94ce.jpg)
 
       +  Heap Info    
-          To do...
+          ![guider_func_heap](https://cloud.githubusercontent.com/assets/15862689/20266080/c317323a-aab7-11e6-95a8-3b7391cf847d.jpg)
 
       +  Block Info    
           ![guider_func_block](https://cloud.githubusercontent.com/assets/15862689/20256056/7bf12696-aa84-11e6-9ee5-6bed7244f030.jpg)
