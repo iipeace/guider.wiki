@@ -3,11 +3,14 @@ Welcome to guider wiki!
 
 
 - What is guider?
-
+``````````````````````````````````````````
+``````````````````````````````````````````
 
 
 
 - How to use
+``````````````````````````````````````````
+``````````````````````````````````````````
 
 
 
@@ -65,6 +68,8 @@ Welcome to guider wiki!
       +  Graph Info
       +  IRQ Info
       +  Syscall Info
+      +  Module Info
+      +  Creation Info
       +  Preemption Info
       +  Dependency Info
 
@@ -72,6 +77,7 @@ Welcome to guider wiki!
 
    2.  Function mode
 ![guider_functionprofiler](https://cloud.githubusercontent.com/assets/15862689/17049409/3ab0988a-5028-11e6-9fab-eb5e9c70732d.jpg)
+
       +  CPU Info
       +  Mem Info
       +  Heap Info
@@ -85,5 +91,6 @@ Welcome to guider wiki!
 
    4.  File mode
 ![guider_fileprofiler](https://cloud.githubusercontent.com/assets/15862689/17049427/47be09cc-5028-11e6-828e-8c03f587b44e.jpg)
+
 
 
