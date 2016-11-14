@@ -124,7 +124,7 @@ $ guider.py top
 
 
    3.  Top mode    
-       ![guider_top](https://cloud.githubusercontent.com/assets/15862689/20255827/f9f45b1e-aa82-11e6-8a96-d7aeac2aafda.jpg)
+       ![guider_top](https://cloud.githubusercontent.com/assets/15862689/20267305/5f8b1ef6-aabd-11e6-86e0-ff3b6912404c.jpg)
 
 
    4.  File mode    
