@@ -107,31 +107,53 @@ $ guider.py top
        >Drcl: total time(ms) that a thread has been reclaiming directly    
 
       +  Interval Info    
-          ![guider_interval](https://cloud.githubusercontent.com/assets/15862689/14590631/b91d82de-053a-11e6-811a-898eea9f8669.jpg)
+          ![guider_interval](https://cloud.githubusercontent.com/assets/15862689/14590631/b91d82de-053a-11e6-811a-898eea9f8669.jpg)    
+          This is interval output about resource usage in thread mode.    
+          user can analyze resource usage of threads in each specific seconds.    
+          [option] -i    
 
       +  Graph Info    
-          ![guider_graph](https://cloud.githubusercontent.com/assets/15862689/20256537/94d365cc-aa87-11e6-999d-7c3876ef72d8.jpg)
+          ![guider_graph](https://cloud.githubusercontent.com/assets/15862689/20256537/94d365cc-aa87-11e6-999d-7c3876ef72d8.jpg)    
+          This is graphical output about resource usage in thread mode.    
+          user can analyze resource usage of threads in graphical image.    
+          [option] -i -e g    
+
 
       +  IRQ Info    
-          ![guider_irq](https://cloud.githubusercontent.com/assets/15862689/20255747/77924e1a-aa82-11e6-8c04-75f5c9aac883.jpg)
+          ![guider_irq](https://cloud.githubusercontent.com/assets/15862689/20255747/77924e1a-aa82-11e6-8c04-75f5c9aac883.jpg)    
+          This is output about interrupt details in thread mode.    
+          [option] -e i    
 
       +  Syscall Info    
-          ![guider_syscall](https://cloud.githubusercontent.com/assets/15862689/20255853/3f2bc7bc-aa83-11e6-9797-bf2c97b9296c.jpg)
+          ![guider_syscall](https://cloud.githubusercontent.com/assets/15862689/20255853/3f2bc7bc-aa83-11e6-9797-bf2c97b9296c.jpg)    
+          This is output about system call details in thread mode.    
+          [option] -t    
 
       +  Module Info    
-          ![guider_module](https://cloud.githubusercontent.com/assets/15862689/20256663/487f34a2-aa88-11e6-97fe-3afeac89757c.jpg)
+          ![guider_module](https://cloud.githubusercontent.com/assets/15862689/20256663/487f34a2-aa88-11e6-97fe-3afeac89757c.jpg)    
+          This is output about kernel module details in thread mode.    
 
       +  Creation Info    
-          ![guider_creation](https://cloud.githubusercontent.com/assets/15862689/20255890/889ea4aa-aa83-11e6-84d5-de2561503be5.jpg)
+          ![guider_creation](https://cloud.githubusercontent.com/assets/15862689/20255890/889ea4aa-aa83-11e6-84d5-de2561503be5.jpg)    
+          This is output about thread creation details in thread mode.    
+          user can analyze thread tree and wait time that a parent thread waits its child threads.    
+          [option] -a    
 
       +  Preemption Info    
-          ![guider_preempt](https://cloud.githubusercontent.com/assets/15862689/20256349/443d0754-aa86-11e6-8a89-2c51080e6f14.jpg)
+          ![guider_preempt](https://cloud.githubusercontent.com/assets/15862689/20256349/443d0754-aa86-11e6-8a89-2c51080e6f14.jpg)    
+          This is output about preemption details in thread mode.    
+          user can analyze which threads had preempted a specific thread.    
+          [option] -p    
 
       +  Signal Info    
-          ![guider_signal](https://cloud.githubusercontent.com/assets/15862689/20256281/c6cd2790-aa85-11e6-82cf-9045e4147b32.jpg)
+          ![guider_signal](https://cloud.githubusercontent.com/assets/15862689/20256281/c6cd2790-aa85-11e6-82cf-9045e4147b32.jpg)    
+          This is output about signal traffic in thread mode.    
+          [option] -a    
 
       +  Dependency Info    
-          ![guider_dependency](https://cloud.githubusercontent.com/assets/15862689/20256536/94d1c154-aa87-11e6-9460-8c75cdc32336.jpg)
+          ![guider_dependency](https://cloud.githubusercontent.com/assets/15862689/20256536/94d1c154-aa87-11e6-9460-8c75cdc32336.jpg)    
+          This is output about dependency of each threads in thread mode.    
+          [option] -D    
 
 
 
