@@ -77,6 +77,34 @@ $ guider.py top
 
    1.  Thread mode    
        ![guider_main](https://cloud.githubusercontent.com/assets/15862689/14590632/b926b1d8-053a-11e6-8020-61f1a78d0d8a.jpg)
+       This is output in thread mode. user can analyze resource usage of threads accurately.    
+
+       [CPU Info] section includes bellow information.    
+       >Usage: cpu time(ms) that a thread has been running    
+       >Delay: total time(ms) that a thread has been being preempted    
+       >Prio: highst priority that a thread has been running at    
+       >IRQ: cpu time(ms) that a thread has been running in interupt context    
+
+       [SCHED Info] section includes bellow information.    
+       >Yld: yield number    
+       >Lose: preempted number    
+       >Steal: preemption number    
+       >Mig: migration number    
+
+       [BLOCK Info] section includes bellow information.    
+       >Read: total time(ms) that a thread has been being blocked for disk read    
+       >MB: total size(MB) that a thread has been reading from disk    
+       >WCnt: total number that a thread has been writing to disk    
+       >MB: total size(MB) that a thread has been writing to disk    
+
+       [MEM Info] section includes bellow information.    
+       >Sum: total size(MB) that a thread has been allocating to memory(PAGE)    
+       >Usr: user-space size(MB) that a thread has been allocating to memory(PAGE)    
+       >Buf: page cache size(MB) that a thread has been allocating to memory(PAGE)   
+       >Ker: kernel-space size(MB) that a thread has been allocating to memory(PAGE)    
+       >Rcl: total size(MB) that a thread has been being reclaimed by other threads    
+       >Wst: wasting size(MB) that a thread has been allocating to memory(PAGE) in kernel space    
+       >Drcl: total time(ms) that a thread has been reclaiming directly    
 
       +  Interval Info    
           ![guider_interval](https://cloud.githubusercontent.com/assets/15862689/14590631/b91d82de-053a-11e6-811a-898eea9f8669.jpg)
