@@ -158,13 +158,13 @@ $ guider.py top
 
 
    2.  Function mode    
-       ![guider_func_thread](https://cloud.githubusercontent.com/assets/15862689/20256055/7bf0bf3a-aa84-11e6-9723-cacf450afcee.jpg)
+       ![guider_func_thread](https://cloud.githubusercontent.com/assets/15862689/20332584/2d58ca8a-abf0-11e6-9112-005dbba2e572.jpg)    
 
       +  CPU Info    
-          ![guider_func_cpu](https://cloud.githubusercontent.com/assets/15862689/20256058/7bf569b8-aa84-11e6-80e2-fc46beb5e7ad.jpg)
+          ![guider_func_cpu](https://cloud.githubusercontent.com/assets/15862689/20332586/2d5cd990-abf0-11e6-979c-cd172a9a63bc.jpg)    
 
       +  Mem Info    
-          ![guider_func_mem](https://cloud.githubusercontent.com/assets/15862689/20256057/7bf131ae-aa84-11e6-94d9-8db23a4c94ce.jpg)
+          ![guider_func_mem](https://cloud.githubusercontent.com/assets/15862689/20332585/2d5939b6-abf0-11e6-9c6e-e785f8265667.jpg)    
 
       +  Heap Info    
           ![guider_func_heap](https://cloud.githubusercontent.com/assets/15862689/20266080/c317323a-aab7-11e6-95a8-3b7391cf847d.jpg)
