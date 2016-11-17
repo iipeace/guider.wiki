@@ -77,7 +77,8 @@ $ guider.py top
 
    1.  Thread mode    
        ![guider_main](https://cloud.githubusercontent.com/assets/15862689/14590632/b926b1d8-053a-11e6-8020-61f1a78d0d8a.jpg)
-       This is output in thread mode. user can analyze resource usage of threads accurately.    
+       This is output in thread mode.    
+       User can analyze resource usage of threads accurately.    
 
        [CPU Info] section includes bellow information.    
        >Usage: cpu time(ms) that a thread has been running    
@@ -109,13 +110,13 @@ $ guider.py top
       +  Interval Info    
           ![guider_interval](https://cloud.githubusercontent.com/assets/15862689/14590631/b91d82de-053a-11e6-811a-898eea9f8669.jpg)    
           This is interval output about resource usage in thread mode.    
-          user can analyze resource usage of threads in each specific seconds.    
+          User can analyze resource usage of threads in each specific seconds.    
           [option] -i    
 
       +  Graph Info    
           ![guider_graph](https://cloud.githubusercontent.com/assets/15862689/20256537/94d365cc-aa87-11e6-999d-7c3876ef72d8.jpg)    
           This is graphical output about resource usage in thread mode.    
-          user can analyze resource usage of threads in graphical image.    
+          User can analyze resource usage of threads in graphical image.    
           [option] -i -e g    
 
 
@@ -136,13 +137,13 @@ $ guider.py top
       +  Creation Info    
           ![guider_creation](https://cloud.githubusercontent.com/assets/15862689/20255890/889ea4aa-aa83-11e6-84d5-de2561503be5.jpg)    
           This is output about thread creation details in thread mode.    
-          user can analyze thread tree and wait time that a parent thread waits its child threads.    
+          User can analyze thread tree and wait time that a parent thread waits its child threads.    
           [option] -a    
 
       +  Preemption Info    
           ![guider_preempt](https://cloud.githubusercontent.com/assets/15862689/20256349/443d0754-aa86-11e6-8a89-2c51080e6f14.jpg)    
           This is output about preemption details in thread mode.    
-          user can analyze which threads had preempted a specific thread.    
+          User can analyze which threads had preempted a specific thread.    
           [option] -p    
 
       +  Signal Info    
@@ -159,28 +160,48 @@ $ guider.py top
 
    2.  Function mode    
        ![guider_func_thread](https://cloud.githubusercontent.com/assets/15862689/20332584/2d58ca8a-abf0-11e6-9112-005dbba2e572.jpg)    
+       This is output about thread list profiled in function mode.    
+       User can select specific threads (with -g option) and analyze its resource usage by function.    
+       But symbol of die threads will not shown.     
+       [option] -f    
 
       +  CPU Info    
           ![guider_func_cpu](https://cloud.githubusercontent.com/assets/15862689/20332586/2d5cd990-abf0-11e6-979c-cd172a9a63bc.jpg)    
+          This is output about cpu usage of specific threads by function in function mode.    
 
       +  Mem Info    
           ![guider_func_mem](https://cloud.githubusercontent.com/assets/15862689/20332585/2d5939b6-abf0-11e6-9c6e-e785f8265667.jpg)    
+          This is output about memory usage of specific threads by function in function mode.    
+          [option] -e m    
 
       +  Heap Info    
           ![guider_func_heap](https://cloud.githubusercontent.com/assets/15862689/20266080/c317323a-aab7-11e6-95a8-3b7391cf847d.jpg)
+          This is output about heap usage of specific threads by function in function mode.    
+          [option] -e h    
 
       +  Block Info    
           ![guider_func_block](https://cloud.githubusercontent.com/assets/15862689/20256056/7bf12696-aa84-11e6-9ee5-6bed7244f030.jpg)
+          This is output about disk(block) usage of specific threads by function in function mode.    
+          [option] -e b    
 
 
    3.  Top mode    
-       ![guider_top](https://cloud.githubusercontent.com/assets/15862689/20267305/5f8b1ef6-aabd-11e6-86e0-ff3b6912404c.jpg)
+       ![guider_top](https://cloud.githubusercontent.com/assets/15862689/20267305/5f8b1ef6-aabd-11e6-86e0-ff3b6912404c.jpg)    
+       This is output about resource usage of processes profiled in top mode.    
+       User can analyze resource usage of process / thread(with -e t) in real-time.    
+       [option] top    
 
 
    4.  File mode    
-       ![guider_fileprofiler](https://cloud.githubusercontent.com/assets/15862689/17049427/47be09cc-5028-11e6-828e-8c03f587b44e.jpg)
+       ![guider_fileprofiler](https://cloud.githubusercontent.com/assets/15862689/17049427/47be09cc-5028-11e6-828e-8c03f587b44e.jpg)    
+       This is output about file usage of processes profiled in file mode.    
+       User can analyze file usage (on-memory) of process.    
+       [option] -F    
 
 
    5.  System mode    
-       ![guider_system](https://cloud.githubusercontent.com/assets/15862689/20256282/c6f45964-aa85-11e6-9d8c-6911f4a00b49.jpg)       
+       ![guider_system](https://cloud.githubusercontent.com/assets/15862689/20256282/c6f45964-aa85-11e6-9d8c-6911f4a00b49.jpg)    
+       This is output about system information in system mode.    
+       [option] -y    
+   
 
