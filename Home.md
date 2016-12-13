@@ -193,7 +193,7 @@ $ guider.py top
 
 
    4.  File mode    
-       ![guider_fileprofiler](https://cloud.githubusercontent.com/assets/15862689/17049427/47be09cc-5028-11e6-828e-8c03f587b44e.jpg)    
+       ![guider_file](https://cloud.githubusercontent.com/assets/15862689/21133009/26590f40-c15a-11e6-97ce-dc9da519a2fb.jpg)    
        This is output about file usage of processes profiled in file mode.    
        User can analyze file usage (on-memory) of process.    
        [option] -F    
