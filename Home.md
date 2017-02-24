@@ -196,6 +196,14 @@ $ guider.py top
        This is output about resource usage of processes profiled in top mode.    
        User can analyze resource usage of process / thread(with -e t) in real-time.    
        [option] top    
+       ![guider_top_summary](https://cloud.githubusercontent.com/assets/15862689/23285464/b8d929f6-fa74-11e6-9b57-1a45d79a6e6a.jpg)    
+       This is output about summarized resource usage of system profiled in top mode.    
+       User can analyze summarized resource usage of system.    
+       [option] top -o    
+       ![guider_top_graph](https://cloud.githubusercontent.com/assets/15862689/23285445/a03e0bf0-fa74-11e6-9f5a-872a3f10fe48.png)    
+       This is a graph about resource usage of system profiled in top mode.    
+       User can analyze resource usage of process / thread(with -e t) by graph.    
+       [option] top -I [output file] -eg    
 
 
    4.  File mode    
