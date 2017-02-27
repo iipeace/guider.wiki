@@ -120,7 +120,7 @@ $ guider.py top
           [option] -i    
 
       +  Graph Info    
-          ![guider_graph](https://cloud.githubusercontent.com/assets/15862689/20256537/94d365cc-aa87-11e6-999d-7c3876ef72d8.jpg)    
+          ![guider_interval](https://cloud.githubusercontent.com/assets/15862689/23349234/a6894a6a-fcf4-11e6-911f-7d2df9e1d571.png)    
           This is graphical output about resource usage in thread mode.    
           User can analyze resource usage of threads in graphical image.    
           [option] -i -e g    
