@@ -5,14 +5,13 @@ Welcome to guider wiki!
 - What is guider?
 ``````````````````````````````````````````
 Do you struggle to improve system performance or to find root cause that makes system abnormal?   
-Guider is made to measure system performance and to give user hints to improve system performance.   
-You can profile resource usage of thread, process, function with this tool.
-Use keyword "github performance guider" in google if you want to find this page.   
+Guider is made to measure amount of system resource usage and to trace system behavior.   
+You can analyze your performance issues effectively with this tool.   
 
-Guider pursues three characteristics.
-1. easy to use: just run without install or setting
-2. measure correct: measure time in ms and size in MB/KB
-3. integrate functions: show cpu / memory / disk usage per thread / process / function (user/kernel)
+Guider pursues three characteristics as bellow.
+>1. easy to use: just run without installation or setting
+>2. measure correctly: time in ms, size in MB
+>3. integrate features: show as much information as possible
 ``````````````````````````````````````````
 
 
