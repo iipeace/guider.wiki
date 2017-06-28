@@ -15,6 +15,7 @@ Guider pursues three characteristics as bellow.
 
 Documents are available.
 - Introducing guider (https://github.com/iipeace/guider/files/1082855/guider_introduce.pdf)
+- How to function analysis (https://github.com/iipeace/guider/files/1107406/guider_function_anlaysis.pdf)
 ``````````````````````````````````````````
 
 
