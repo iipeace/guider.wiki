@@ -14,7 +14,7 @@ Guider pursues three characteristics as bellow.
 3. integrate features: show as much information as possible
 
 Documents are available.
-- Introducing guider (https://github.com/iipeace/guider/files/1082855/guider_introduce.pdf)
+- Introducing guider (https://github.com/iipeace/guider/files/1113703/guider_introduction.pdf)
 - How to function analysis (https://github.com/iipeace/guider/files/1107580/guider_function_anlaysis.pdf)
 ``````````````````````````````````````````
 
