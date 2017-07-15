@@ -13,10 +13,8 @@ Guider pursues three characteristics as bellow.
 2. measure correctly: time in ms, size in MB
 3. integrate features: show as much information as possible
 
-Documents are available.
-- Introducing guider (https://github.com/iipeace/guider/files/1113703/guider_introduction.pdf)
-- How to function analysis (https://github.com/iipeace/guider/files/1107580/guider_function_anlaysis.pdf)
-- How to top analysis (https://github.com/iipeace/guider/files/1114439/guider_top_anlaysis.pdf)
+Document are available.
+- Introducing guider (https://github.com/iipeace/guider/files/1149974/guider_20170715.pdf)
 ``````````````````````````````````````````
 
 
