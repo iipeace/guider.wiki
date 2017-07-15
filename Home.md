@@ -15,6 +15,7 @@ Guider pursues three characteristics as bellow.
 
 Document are available.
 - Introducing guider (https://github.com/iipeace/guider/files/1149974/guider_20170715.pdf)
+- Introducing guider (http://events.linuxfoundation.org/sites/events/files/slides/guider_20170715.pdf)
 ``````````````````````````````````````````
 
 
