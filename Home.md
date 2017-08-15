@@ -346,6 +346,68 @@ $ guider.py -h -a
           This is output about thread creation details in thread mode.    
           User can analyze thread tree and wait time that a parent thread waits its child threads.    
 
+      +  Custom Event Info [-c option]    
+          ``````````````````````````````````````````
+          [Thread CUSTOM Event Info]
+          ==========================================================================================================================================================
+                       Event                           Comm( Tid )      Count  MaxPeriod  MinPeriod
+          ==========================================================================================================================================================
+                   hrtimer_cancel                     TOTAL(  -  )         52   0.111849   0.000109
+                                                   synergyc( 3604)         33   0.003995   0.000373
+                                                     guider(22424)          6   0.002951   0.000147
+                                                     guider(14882)          2   0.111849   0.111849
+                                            Chrome_IOThread( 3735)          2   0.000266   0.000266
+                                                       Xorg( 1636)          2   0.000109   0.000109
+                                                   synergyc( 3602)          2   0.000053   0.000053
+                                                   KnottyUI(22243)          1   0.000000   0.000000
+                                            Plex Media Serv(14880)          1   0.000000   0.000000
+                                            chromium-browse( 4273)          1   0.000000   0.000000
+                                            BrowserBlocking( 3729)          1   0.000000   0.000000
+                                                      gmain( 2233)          1   0.000000   0.000000
+          ----------------------------------------------------------------------------------------------------------------------------------------------------------
+          ``````````````````````````````````````````
+          ``````````````````````````````````````````
+          [Thread CUSTOM Event History]
+          ==========================================================================================================================================================
+                       EVENT                  TIME                COMM(  TID) ARG
+          ==========================================================================================================================================================
+                   hrtimer_cancel            0.033069         synergyc( 3602) hrtimer=ffff880fc45d1a70
+                   hrtimer_cancel            0.033122         synergyc( 3602) hrtimer=ffff880fc45d1a70
+                   hrtimer_cancel            0.065970           guider(14882) hrtimer=ffff88101fd6dce0
+                   hrtimer_cancel            0.177819           guider(14882) hrtimer=ffff88101fd6dce0
+                   hrtimer_cancel            0.521354           guider(22424) hrtimer=ffff88101fc4dce0
+                   hrtimer_cancel            0.524193           guider(22424) hrtimer=ffff880e6b9a5de0
+                   hrtimer_cancel            0.525349           guider(22424) hrtimer=ffff88101fc4dce0
+                   hrtimer_cancel            0.526243           guider(22424) hrtimer=ffff8800c126bde0
+                   hrtimer_cancel            0.526390           guider(22424) hrtimer=ffff8801009f3de0
+                   hrtimer_cancel            0.529209            gmain( 2233) hrtimer=ffff880f8fe8fa70
+                   hrtimer_cancel            0.529341           guider(22424) hrtimer=ffff88101fc4dce0
+                   hrtimer_cancel            0.725987  Chrome_IOThread( 3735) hrtimer=ffff880f67b3ddf8
+                   hrtimer_cancel            0.726215  BrowserBlocking( 3729) hrtimer=ffff8800c126bde0
+                   hrtimer_cancel            0.726253  Chrome_IOThread( 3735) hrtimer=ffff880f67b3ddf8
+                   hrtimer_cancel            0.726379  chromium-browse( 4273) hrtimer=ffff880f66e75de0
+                   hrtimer_cancel            1.072608  Plex Media Serv(14880) hrtimer=ffff88101fccdce0
+                   hrtimer_cancel            1.388184         synergyc( 3604) hrtimer=ffff88101fcadce0
+                   hrtimer_cancel            1.392177         synergyc( 3604) hrtimer=ffff88101fcadce0
+                   hrtimer_cancel            1.396172         synergyc( 3604) hrtimer=ffff88101fcadce0
+                   hrtimer_cancel            1.400166         synergyc( 3604) hrtimer=ffff88101fcadce0
+                   hrtimer_cancel            1.402252         KnottyUI(22243) hrtimer=ffff880f9176dde0
+                   hrtimer_cancel            1.404160         synergyc( 3604) hrtimer=ffff88101fcadce0
+                   hrtimer_cancel            1.408155         synergyc( 3604) hrtimer=ffff88101fcadce0
+                   hrtimer_cancel            1.412149         synergyc( 3604) hrtimer=ffff88101fcadce0
+                   hrtimer_cancel            1.415771         synergyc( 3604) hrtimer=ffff8800c127fde0
+                   hrtimer_cancel            1.416144         synergyc( 3604) hrtimer=ffff88101fcadce0
+                   hrtimer_cancel            1.420138         synergyc( 3604) hrtimer=ffff88101fcadce0
+                   hrtimer_cancel            1.424133         synergyc( 3604) hrtimer=ffff88101fcadce0
+                   hrtimer_cancel            1.428128         synergyc( 3604) hrtimer=ffff88101fcadce0
+                   hrtimer_cancel            1.432122         synergyc( 3604) hrtimer=ffff88101fcadce0
+                   hrtimer_cancel            1.436117         synergyc( 3604) hrtimer=ffff88101fcadce0
+                   hrtimer_cancel            1.438559             Xorg( 1636) hrtimer=ffff880fc4abd938
+          ``````````````````````````````````````````
+
+          This is output about custom event info in thread mode.    
+          User can analyze ftrace tracing points.    
+
       +  Preemption Info [-p option]    
           ``````````````````````````````````````````
           [Thread Info] [ Elapsed: 2.742 ] [ Start: 75.657 ] [ Running: 139 ] [ CtxSwc: 20255 ] [ LogSize: 5500 KB ] [ Unit: Sec/MB/NR ]
@@ -430,6 +492,72 @@ $ guider.py -h -a
 
           This is output about signal traffic in thread mode.    
 
+      +  User event Info [-U option]    
+          ``````````````````````````````````````````
+          [Thread USER Event Info]
+          ==========================================================================================================================================================
+                       Event                           Comm( Tid )      Usage      Count    ProcMax    ProcMin   InterMax   InterMin
+          ==========================================================================================================================================================
+                      diskFunc                        TOTAL(  -  )   0.004830          1   0.004830   0.004830   0.000000   0.000000
+                                                      a.out(15158)   0.004830          1   0.004830   0.004830   0.000000   0.000000
+
+                      cpuFunc                         TOTAL(  -  )   0.000000          1   0.000000   0.000000   0.000000   0.000000
+                                                      a.out(15158)   0.000000          1   0.000000   0.000000   0.000000   0.000000
+          ----------------------------------------------------------------------------------------------------------------------------------------------------------
+          ``````````````````````````````````````````
+          ``````````````````````````````````````````
+          [Thread USER Event History]
+          ==========================================================================================================================================================
+                       EVENT                TYPE     TIME                COMM(  TID)      CALLER         ELAPSED
+          ==========================================================================================================================================================
+                      diskFunc              ENTER   1.981194            a.out(15158)                           -
+                      diskFunc               EXIT   1.986024            a.out(15158)        0x400ab3    0.004830
+                      cpuFunc               ENTER   1.986029            a.out(15158)                           -
+          ----------------------------------------------------------------------------------------------------------------------------------------------------------
+          ``````````````````````````````````````````
+
+          This is output about user event info in thread mode.    
+          User can analyze user-level function call events.    
+
+
+      +  Kernel event Info [-K option]    
+          ``````````````````````````````````````````
+          [Thread KERNEL Event Info]
+          ==========================================================================================================================================================
+                       Event                           Comm( Tid )      Usage      Count    ProcMax    ProcMin   InterMax   InterMin
+          ==========================================================================================================================================================
+                        open                          TOTAL(  -  )   0.000000          0   0.000000   0.000000   0.000000   0.000000
+                                                     guider(15403)   0.000000          0   0.000000   0.000000   0.000000   0.000000
+                                                     guider(22424)   0.000000          0   0.000000   0.000000   0.000000   0.000000
+          ----------------------------------------------------------------------------------------------------------------------------------------------------------
+          ``````````````````````````````````````````
+          ``````````````````````````````````````````
+          [Thread KERNEL Event History]
+          ==========================================================================================================================================================
+                       EVENT                TYPE     TIME                COMM(  TID)         CALLER            ELAPSED ARG
+          ==========================================================================================================================================================
+                        open                 EXIT   0.000000           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/sched/sched_switch/filter"
+                        open                 EXIT   0.000064           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/sched/sched_switch/enable"
+                        open                 EXIT   0.000186           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/sched/sched_migrate_task/enable"
+                        open                 EXIT   0.000414           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/sched/sched_process_exit/enable"
+                        open                 EXIT   0.000644           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/sched/sched_process_wait/enable"
+                        open                 EXIT   0.000877           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/raw_syscalls/sys_enter/filter"
+                        open                 EXIT   0.000921           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/raw_syscalls/sys_enter/enable"
+                        open                 EXIT   0.000959           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/power/suspend_resume/enable"
+                        open                 EXIT   0.001026           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/module/module_load/enable"
+                        open                 EXIT   0.001260           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/module/module_free/enable"
+                        open                 EXIT   0.001488           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/module/module_put/enable"
+                        open                 EXIT   0.002246           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/power/cpu_idle/enable"
+                        open                 EXIT   0.002985           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/power/cpu_frequency/enable"
+                        open                 EXIT   0.003325           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/vmscan/mm_vmscan_direct_reclaim_begin/enable"
+                        open                 EXIT   0.003552           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/vmscan/mm_vmscan_direct_reclaim_end/enable"
+                        open                 EXIT   0.003778           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/task/enable"
+                        open                 EXIT   0.004226           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/signal/enable"
+          ``````````````````````````````````````````
+
+          This is output about kernel event info in thread mode.    
+          User can analyze kernel-level function call events.    
+
       +  Dependency Info [-D option]    
           ``````````````````````````````````````````
           [Thread Dependency Info]
@@ -481,7 +609,6 @@ $ guider.py -h -a
           ``````````````````````````````````````````
 
           This is output about dependency of each threads in thread mode.    
-
 
 
    2.  Function mode [-f option]    
