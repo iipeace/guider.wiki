@@ -683,27 +683,116 @@ $ guider.py -h -a
           This is output about disk(block) usage of specific threads by function in function mode.    
 
 
-   3.  Top mode    
-       ![guider_top](https://cloud.githubusercontent.com/assets/15862689/20267305/5f8b1ef6-aabd-11e6-86e0-ff3b6912404c.jpg)    
+   3.  Top mode [top option]    
+       ``````````````````````````````````````````
+       [Top Info] [Time: 2863246.420] [Interval: 1.0] [Ctxt: 1711] [Fork: 0] [IRQ: 898] [Core: 12] [Task: 337/814] [RAM: 64374] [Swap: 65477] [Unit: %/MB/NR]
+       ==========================================================================================================================================================
+         ID   | CPU (Usr/Ker/Blk/IRQ)| Mem (Free/Anon/File/Slab)| Swap (Used/ InOut )| Reclaim  | BlkRW | NrFlt | NrBlk | NrSIRQ  | NrMlk | NrDrt  |   NetIO    |
+       ----------------------------------------------------------------------------------------------------------------------------------------------------------
+       Total  |  0 %( 0 / 0 / 0 / 0 )|60942( -2 / 0  / 0  / 0  )| 481  ( 0  /  0/0  )|   0/0    |  0/0  |   0   |   0   |   125   |  13   |   9    |   3K/2K    |
+       ----------------------------------------------------------------------------------------------------------------------------------------------------------
+       Core/0 |  0 %( 0 / 0 / 0 / 0 )|                                                                                                     | 1171 Mhz [1171-3418]
+       Core/1 |  0 %( 0 / 0 / 0 / 0 )|                                                                                                     | 1171 Mhz [1171-3418]
+       Core/2 |  0 %( 0 / 0 / 0 / 0 )|                                                                                                     | 1171 Mhz [1171-3418]
+       Core/3 |  0 %( 0 / 0 / 0 / 0 )|                                                                                                     | 1171 Mhz [1171-3418]
+       Core/4 |  0 %( 0 / 0 / 0 / 0 )|                                                                                                     | 1171 Mhz [1171-3418]
+       Core/5 | 17 %(17 / 0 / 0 / 0 )|#################                                                                                    | 1171 Mhz [1171-3418]
+       Core/6 |  0 %( 0 / 0 / 0 / 0 )|                                                                                                     | 3418 Mhz [1171-3418]
+       Core/7 |  0 %( 0 / 0 / 0 / 0 )|                                                                                                     | 1171 Mhz [1171-3418]
+       Core/8 |  0 %( 0 / 0 / 0 / 0 )|                                                                                                     | 1171 Mhz [1171-3418]
+       Core/9 |  0 %( 0 / 0 / 0 / 0 )|                                                                                                     | 1171 Mhz [1171-3418]
+       Core/10|  0 %( 0 / 0 / 0 / 0 )|                                                                                                     | 1171 Mhz [1171-3418]
+       Core/11|  0 %( 0 / 0 / 0 / 0 )|                                                                                                     | 1171 Mhz [1171-3418]
+       ==========================================================================================================================================================
+           Process      ( ID  / Pid / Nr / Pri)| CPU(Usr/Ker/Dly)|  Mem(RSS/Txt/Shr/Swp)| Blk( RD / WR /NrFlt)| Yld | Prmt | FD | LifeTime|    SignalHandler    |
+       ----------------------------------------------------------------------------------------------------------------------------------------------------------
+               synergyc ( 3602/    1/   3/C  0)|  17( 17/  0/  -)|  285(152/  0/  1/  0)|   0(   -/   -/    0)|    -|     -|  64|795:19:42|      180000200      |
+          firewire_ohci (  216/    2/   1/C-20)|   0(  0/  0/  -)|    0(  0/  0/  0/  -)|   0(   -/   -/    0)|    -|     -|  64|795:20:45|                     |
+        chromium-browse ( 3715/ 3711/   1/C  0)|   0(  0/  0/  -)|  654(  3/ 40/  0/  7)|   0(   -/   -/    0)|    -|     -| 256|795:19:29|      1800104e8      |
+                 vsftpd ( 1306/    1/   1/C  0)|   0(  0/  0/  -)|   22(  0/  0/  0/  0)|   0(   -/   -/    0)|    -|     -|  64|795:20:41|        12001        |
+               firewire (  215/    2/   1/C-20)|   0(  0/  0/  -)|    0(  0/  0/  0/  -)|   0(   -/   -/    0)|    -|     -|  64|795:20:45|                     |
+              scsi_eh_5 (  224/    2/   1/C  0)|   0(  0/  0/  -)|    0(  0/  0/  0/  -)|   0(   -/   -/    0)|    -|     -|  64|795:20:45|                     |
+         NetworkManager ( 1147/    1/   4/C  0)|   0(  0/  0/  -)|  335(  4/  1/  3/  0)|   0(   -/   -/    0)|    -|     -|  64|795:20:42|      180010000      |
+        unity-panel-ser (11628/ 1803/   3/C  0)|   0(  0/  0/  -)|  476( 15/  0/ 10/  0)|   0(   -/   -/    0)|    -|     -|  64|  1:46:31|      180004002      |
+        Plex Media Serv ( 2956/ 2931/  16/C  0)|   0(  0/  0/  -)|  436( 40/  9/  9/ 29)|   0(   -/   -/    0)|    -|     -| 128|795:20:34|      1800044ee      |
+                  getty ( 1785/    1/   1/C  0)|   0(  0/  0/  -)|   17(  0/  0/  0/  0)|   0(   -/   -/    0)|    -|     -|  64|795:20:41|                     |
+        unity-scope-loa ( 8422/ 1803/   4/C  0)|   0(  0/  0/  -)|  652( 23/  0/ 11/  0)|   0(   -/   -/    0)|    -|     -| 128| 22:14:19|      180000000      |
+              scsi_eh_0 (  219/    2/   1/C  0)|   0(  0/  0/  -)|    0(  0/  0/  0/  -)|   0(   -/   -/    0)|    -|     -|  64|795:20:45|                     |
+        chromium-browse ( 4348/ 3715/  10/C  0)|   0(  0/  0/  -)| 1105( 31/ 40/ 13/ 23)|   0(   -/   -/    0)|    -|     -| 512|795:17:56|      1c0014eed      |
+                   bash ( 4027/ 3565/   1/C  0)|   0(  0/  0/  -)|   26(  3/  0/  1/  1)|   0(   -/   -/    0)|    -|     -| 256|795:19: 1|      4b817efb       |
+        indicator-datet ( 2097/ 1803/   6/C  0)|   0(  0/  0/  -)| 1133(  4/  0/  3/  1)|   0(   -/   -/    0)|    -|     -|  64|795:20:41|      180000000      |
+            gvfsd-trash ( 2658/ 1803/   4/C  0)|   0(  0/  0/  -)|  421(  2/  0/  2/  0)|   0(   -/   -/    0)|    -|     -|  64|795:20:39|      180000000      |
+        indicator-bluet ( 2091/ 1803/   3/C  0)|   0(  0/  0/  -)|  256(  1/  0/  1/  0)|   0(   -/   -/    0)|    -|     -|  64|795:20:41|      180000000      |
+                  osspd ( 1610/    1/  12/C  0)|   0(  0/  0/  -)|  419(  0/  0/  0/  4)|   0(   -/   -/    0)|    -|     -|  64|795:20:41|      180004003      |
+        indicator-power ( 2093/ 1803/   3/C  0)|   0(  0/  0/  -)|  270(  2/  0/  2/  0)|   0(   -/   -/    0)|    -|     -|  64|795:20:41|      180000000      |
+        upstart-event-b ( 1910/ 1803/   1/C  0)|   0(  0/  0/  -)|   20(  1/  0/  0/  0)|   0(   -/   -/    0)|    -|     -|  64|795:20:41|      180014002      |
+        chromium-browse ( 3711/ 3692/   1/C  0)|   0(  0/  0/  -)|  654(  7/ 40/  4/  7)|   0(   -/   -/    0)|    -|     -| 256|795:19:30|      1800104e8      |
+        chromium-browse ( 4472/ 3715/  10/C  0)|   0(  0/  0/  -)| 1092( 43/ 40/ 23/ 10)|   0(   -/   -/    0)|    -|     -| 512|795:17:50|      1c0014eed      |
+           rtkit-daemon ( 2189/    1/   3/C  1)|   0(  0/  0/  -)|  164(  1/  0/  0/  0)|   0(   -/   -/    0)|    -|     -|  64|795:20:41|      180000000      |
+        chromium-browse ( 4306/ 3715/  10/C  0)|   0(  0/  0/  -)| 1310(152/ 40/ 77/ 18)|   0(   -/   -/    0)|    -|     -| 512|795:17:58|      1c0014eed      |
+
+       ``````````````````````````````````````````
+
        This is output about resource usage of processes profiled in top mode.    
-       User can analyze resource usage of process / thread(with -e t) in real-time.    
-       [option] top    
+       User can analyze resource usage of process / thread(-e t option) in real-time.    
 
-       ![guider_filetop](https://cloud.githubusercontent.com/assets/15862689/25810272/947eaeea-344a-11e7-99e0-791bf1ceb81f.jpg)    
-       This is output about file usage of system profiled in top mode.    
-       User can analyze file usage of system.    
-       [option] top -e f    
+      +  File Info [top -e f option]    
+          ``````````````````````````````````````````
+          [Top File Info] [Time: 2863483.030] [Proc: 337] [FD: 5979] [File: 1543] [Unit: %/MB/NR]
+          ==========================================================================================================================================================
+                PROC       ( ID  / Pid / Nr / Pri)| FD |                                                   PATH                                                    |
+          ----------------------------------------------------------------------------------------------------------------------------------------------------------
+           chromium-browse ( 3790/ 3692/   3/C  0)| 285|    FILE: 253   SOCKET: 21   DEVICE: 5   PIPE: 4   EVENT: 2   PROC: 0                                        |
+                                                  | 383|    /run/shm/.org.chromium.Chromium.nxq6Ay (deleted)                                                         |
+                                                  | 336|    /run/shm/.org.chromium.Chromium.YW8qa2 (deleted)                                                         |
+                                                  | 335|    /run/shm/.org.chromium.Chromium.9rkJ0S (deleted)                                                         |
+                                                  | 332|    /run/shm/.org.chromium.Chromium.OTJc3T (deleted)                                                         |
+                                                  | 326|    socket:[33361129]                                                                                        |
+                                                  | 316|    /run/shm/.org.chromium.Chromium.L1Qv1V (deleted)                                                         |
+                                                  | 305|    /run/shm/.org.chromium.Chromium.rdnIXH (deleted)                                                         |
+                                                  | 301|    /run/shm/.org.chromium.Chromium.0iBtn5 (deleted)                                                         |
+                                                  | 298|    /run/shm/.org.chromium.Chromium.x6rmSQ (deleted)                                                         |
+                                                  | 297|    /run/shm/.org.chromium.Chromium.Lu3ppd (deleted)                                                         |
+                                                  | 295|    /run/shm/.org.chromium.Chromium.P715y8 (deleted)                                                         |
+                                                  | 290|    /run/shm/.org.chromium.Chromium.oM0SpM (deleted)                                                         |
+                                                  | 288|    socket:[33345211]                                                                                        |
+                                                  | 287|    /run/shm/.org.chromium.Chromium.1NqMr4 (deleted)                                                         |
+                                                  | 285|    /run/shm/.org.chromium.Chromium.O3VbrY (deleted)                                                         |
+                                                  | 284|    /run/shm/.org.chromium.Chromium.SDOlTq (deleted)                                                         |
+                                                  | 283|    /run/shm/.org.chromium.Chromium.zmSpuP (deleted)                                                         |
+                                                  | 281|    /run/shm/.org.chromium.Chromium.qNsy7E (deleted)                                                         |
+                                                  | 280|    /run/shm/.org.chromium.Chromium.dkoRM4 (deleted)                                                         |
+                                                  | 279|    /run/shm/.org.chromium.Chromium.SvUOXX (deleted)                                                         |
+                                                  | 278|    /run/shm/.org.chromium.Chromium.V3OReG (deleted)                                                         |
+                                                  | 277|    /run/shm/.org.chromium.Chromium.ZXafZ4 (deleted)                                                         |
+                                                  | 276|    /run/shm/.org.chromium.Chromium.yFXvT0 (deleted)                                                         |
+                                                  | 270|    /run/shm/.org.chromium.Chromium.f0pFHz (deleted)                                                         |
+                                                  | 269|    /run/shm/.org.chromium.Chromium.N98Qhi (deleted)                                                         |
+                                                  | 268|    /run/shm/.org.chromium.Chromium.Ig99pZ (deleted)                                                         |
+                                                  | 267|    /run/shm/.org.chromium.Chromium.4fhSXu (deleted)                                                         |
+                                                  | 266|    socket:[943325]                                                                                          |
+          ``````````````````````````````````````````
 
-       ![guider_top_summary](https://cloud.githubusercontent.com/assets/15862689/23285464/b8d929f6-fa74-11e6-9b57-1a45d79a6e6a.jpg)    
-       This is output about summarized resource usage of system profiled in top mode.    
-       User can analyze summarized resource usage of system.    
-       [option] top -o    
+          This is output about file usage of system profiled in top mode.    
+          User can analyze file usage of system.    
 
-       ![guider_top_graph](https://cloud.githubusercontent.com/assets/15862689/23285445/a03e0bf0-fa74-11e6-9f5a-872a3f10fe48.png)    
-       ![guider_top_chart](https://cloud.githubusercontent.com/assets/15862689/24597375/67f31f22-1880-11e7-8290-64554ed2859c.png)    
-       This is a graph about resource usage of system profiled in top mode.    
-       User can analyze resource usage of process / thread(with -e t) by graph.    
-       [option] top -I [output file] -e g    
+      +  File Info [top -o option]    
+          ``````````````````````````````````````````
+          ``````````````````````````````````````````
+          This is output about summarized resource usage of system profiled in top mode.    
+          User can analyze summarized resource usage of system.    
+
+      +  Summary Info [top -o option]    
+          ``````````````````````````````````````````
+          ``````````````````````````````````````````
+          This is output about summarized resource usage of system profiled in top mode.    
+          User can analyze summarized resource usage of system.    
+
+      +  Image Info [top -I guider.out -e g option]    
+          ![guider_top_graph](https://cloud.githubusercontent.com/assets/15862689/23285445/a03e0bf0-fa74-11e6-9f5a-872a3f10fe48.png)    
+          ![guider_top_chart](https://cloud.githubusercontent.com/assets/15862689/24597375/67f31f22-1880-11e7-8290-64554ed2859c.png)    
+          This is a graph about resource usage of system profiled in top mode.    
+          User can analyze resource usage of process / thread(with -e t) by graph.    
 
 
    4.  File mode    
