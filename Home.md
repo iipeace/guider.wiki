@@ -883,32 +883,32 @@ $ guider.py -h -a
 
       +  Memory Info [top -e m option]    
           ``````````````````````````````````````````
-       [Top Info] [Time: 2871726.780] [Interval: 1.0] [Ctxt: 3184] [Fork: 0] [IRQ: 1136] [Core: 12] [Task: 349/830] [RAM: 64374] [Swap: 65477] [Unit: %/MB/NR]
-       ==========================================================================================================================================================
-         ID   | CPU (Usr/Ker/Blk/IRQ)| Mem (Free/Anon/File/Slab)| Swap (Used/ InOut )| Reclaim  | BlkRW | NrFlt | NrBlk | NrSIRQ  | NrMlk | NrDrt  |   NetIO    |
-       ----------------------------------------------------------------------------------------------------------------------------------------------------------
-       Total  |  8 %( 8 / 0 / 0 / 0 )|46126(-11 / 0  / 10 / 0  )| 481  ( 0  /  0/0  )|   0/0    |  0/0  |   0   |   0   |   350   |  13   |  3548  |   0K/0K    |
-       ==========================================================================================================================================================
-           Process      ( ID  / Pid / Nr / Pri)| CPU(Usr/Ker/Dly)|  Mem(RSS/Txt/Shr/Swp)| Blk( RD / WR /NrFlt)| Yld | Prmt | FD | LifeTime|    SignalHandler    |
-       ----------------------------------------------------------------------------------------------------------------------------------------------------------
-                   gzip (21266/21265/   1/C  0)|  98( 98/  0/  -)|   11(  0/  0/  0/  0)|   0(   -/   -/    0)|    -|     -|  64|  0: 1:36|      181805001      |
-                                    (1)[STACK] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:  20K / NONE:   0K
-                                     (6)[FILE] | SIZE:  10M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:  68K / NONE:8184K
-                                      (2)[ETC] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:   0K / NONE:   0K
-                                     (8)[ANON] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT: 376K / NONE:   0K
-       ----------------------------------------------------------------------------------------------------------------------------------------------------------
-               synergyc ( 3602/    1/   3/C  0)|  16( 16/  0/  -)|  285(152/  0/  1/  0)|   0(   -/   -/    0)|    -|     -|  64|797:41: 2|      180000200      |
-                                    (3)[STACK] | SIZE:  16M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:  28K / NONE:   0K
-                                    (20)[FILE] | SIZE:  47M / RSS:   1M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT: 116K / NONE:  35M
-                                      (2)[ETC] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:   0K / NONE:   0K
-                                    (13)[ANON] | SIZE: 221M / RSS: 151M / PSS: 151M / SWAP:   0M / HUGE: 150M / LOCK:   0K / SDRT:   0K / PDRT: 151M / NONE:  51M
-       ----------------------------------------------------------------------------------------------------------------------------------------------------------
-                    tar (21265/21262/   1/C  0)|   2(  0/  2/  -)|   25(  1/  0/  1/  0)|   0(   -/   -/    0)|    -|     -|  64|  0: 1:36|      180000000      |
-                                    (1)[STACK] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:  24K / NONE:   0K
-                                    (11)[FILE] | SIZE:  24M / RSS:   1M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT: 104K / NONE:  15M
-                                      (2)[ETC] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:   0K / NONE:   0K
-                                     (9)[ANON] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT: 288K / NONE:   0K
-       ----------------------------------------------------------------------------------------------------------------------------------------------------------
+          [Top Info] [Time: 2871726.780] [Interval: 1.0] [Ctxt: 3184] [Fork: 0] [IRQ: 1136] [Core: 12] [Task: 349/830] [RAM: 64374] [Swap: 65477] [Unit: %/MB/NR]
+             ==========================================================================================================================================================
+            ID   | CPU (Usr/Ker/Blk/IRQ)| Mem (Free/Anon/File/Slab)| Swap (Used/ InOut )| Reclaim  | BlkRW | NrFlt | NrBlk | NrSIRQ  | NrMlk | NrDrt  |   NetIO    |
+          ----------------------------------------------------------------------------------------------------------------------------------------------------------
+          Total  |  8 %( 8 / 0 / 0 / 0 )|46126(-11 / 0  / 10 / 0  )| 481  ( 0  /  0/0  )|   0/0    |  0/0  |   0   |   0   |   350   |  13   |  3548  |   0K/0K    |
+             ==========================================================================================================================================================
+              Process      ( ID  / Pid / Nr / Pri)| CPU(Usr/Ker/Dly)|  Mem(RSS/Txt/Shr/Swp)| Blk( RD / WR /NrFlt)| Yld | Prmt | FD | LifeTime|    SignalHandler    |
+          ----------------------------------------------------------------------------------------------------------------------------------------------------------
+                      gzip (21266/21265/   1/C  0)|  98( 98/  0/  -)|   11(  0/  0/  0/  0)|   0(   -/   -/    0)|    -|     -|  64|  0: 1:36|      181805001      |
+                                       (1)[STACK] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:  20K / NONE:   0K
+                                        (6)[FILE] | SIZE:  10M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:  68K / NONE:8184K
+                                         (2)[ETC] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:   0K / NONE:   0K
+                                        (8)[ANON] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT: 376K / NONE:   0K
+          ----------------------------------------------------------------------------------------------------------------------------------------------------------
+                  synergyc ( 3602/    1/   3/C  0)|  16( 16/  0/  -)|  285(152/  0/  1/  0)|   0(   -/   -/    0)|    -|     -|  64|797:41: 2|      180000200      |
+                                       (3)[STACK] | SIZE:  16M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:  28K / NONE:   0K
+                                       (20)[FILE] | SIZE:  47M / RSS:   1M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT: 116K / NONE:  35M
+                                         (2)[ETC] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:   0K / NONE:   0K
+                                       (13)[ANON] | SIZE: 221M / RSS: 151M / PSS: 151M / SWAP:   0M / HUGE: 150M / LOCK:   0K / SDRT:   0K / PDRT: 151M / NONE:  51M
+          ----------------------------------------------------------------------------------------------------------------------------------------------------------
+                       tar (21265/21262/   1/C  0)|   2(  0/  2/  -)|   25(  1/  0/  1/  0)|   0(   -/   -/    0)|    -|     -|  64|  0: 1:36|      180000000      |
+                                       (1)[STACK] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:  24K / NONE:   0K
+                                       (11)[FILE] | SIZE:  24M / RSS:   1M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT: 104K / NONE:  15M
+                                         (2)[ETC] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:   0K / NONE:   0K
+                                        (9)[ANON] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT: 288K / NONE:   0K
+          ----------------------------------------------------------------------------------------------------------------------------------------------------------
           ``````````````````````````````````````````
 
           This is output about memory details of processes in top mode.    
