@@ -13,9 +13,9 @@ Guider pursues three characteristics as bellow.
 2. measure correctly: time in ms, size in MB
 3. integrate features: show as much information as possible
 
-Document are available.
-- Introducing guider (https://github.com/iipeace/guider/files/1149974/guider_20170715.pdf)
-- Introducing guider (http://events.linuxfoundation.org/sites/events/files/slides/guider_20170715.pdf)
+Document files are available.
+- [Download](https://github.com/iipeace/guider/files/1149974/guider_20170715.pdf)
+- [Open](http://events.linuxfoundation.org/sites/events/files/slides/guider_20170715.pdf)
 ``````````````````````````````````````````
 
 
