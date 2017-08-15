@@ -554,7 +554,7 @@ $ guider.py -h -a
 
           This is output about cpu usage of specific threads by function in function mode.    
 
-      +  Mem Info [-e m option]    
+      +  Mem Info [-f -e m option]    
           ``````````````````````````````````````````
           [Function Page Info] [Total: 11416KB] [Alloc: 11444KB(817)] [Free: 188KB(47)] (USER)
           ==========================================================================================================================================================
@@ -598,7 +598,7 @@ $ guider.py -h -a
 
           This is output about memory usage of specific threads by function in function mode.    
 
-      +  Heap Info [-e h option]    
+      +  Heap Info [-f -e h option]    
           ``````````````````````````````````````````
           [Function Heap Info] [Total: 18913KB] [Alloc: 19074KB(16)] [Free: 161KB(1)] (USER)
           ==========================================================================================================================================================
@@ -640,7 +640,7 @@ $ guider.py -h -a
 
           This is output about heap usage of specific threads by function in function mode.    
 
-      +  Block Info [-e b option]    
+      +  Block Info [-f -e b option]    
           ``````````````````````````````````````````
           [Function BLK_RD Info] [Size: 10396KB] [Cnt: 90] (USER)
           ==========================================================================================================================================================
@@ -681,6 +681,69 @@ $ guider.py -h -a
           ``````````````````````````````````````````
 
           This is output about disk(block) usage of specific threads by function in function mode.    
+
+      +  Function Graph Info [-f -e g option]    
+          ``````````````````````````````````````````
+          # tracer: function_graph
+          #
+          #     TIME        CPU  DURATION                  FUNCTION CALLS
+          #      |          |     |   |                     |   |   |   |
+          2868141.800659 |    2)               |  SyS_read() {
+          2868141.800660 |    2)   0.090 us    |    fget_light();
+          2868141.800660 |    2)               |    vfs_read() {
+          2868141.800661 |    2)               |      rw_verify_area() {
+          2868141.800661 |    2)               |        security_file_permission() {
+          2868141.800661 |    2)               |          apparmor_file_permission() {
+          2868141.800661 |    2)               |            common_file_perm() {
+          2868141.800661 |    2)   0.077 us    |              aa_file_perm();
+          2868141.800662 |    2)   0.373 us    |            }
+          2868141.800662 |    2)   0.605 us    |          }
+          2868141.800662 |    2)   0.072 us    |          __fsnotify_parent();
+          2868141.800662 |    2)   0.069 us    |          fsnotify();
+          2868141.800662 |    2)   1.446 us    |        }
+          2868141.800662 |    2)   1.727 us    |      }
+          2868141.800663 |    2)               |      do_sync_read() {
+          2868141.800663 |    2)               |        pipe_read() {
+          2868141.800663 |    2)               |          mutex_lock() {
+          2868141.800663 |    2)   0.028 us    |            _cond_resched();
+          2868141.800663 |    2)   0.366 us    |          }
+          2868141.800664 |    2)   0.021 us    |          generic_pipe_buf_confirm();
+          2868141.800664 |    2)   0.020 us    |          generic_pipe_buf_map();
+          2868141.800664 |    2)   0.364 us    |          pipe_iov_copy_to_user();
+          2868141.800665 |    2)   0.027 us    |          generic_pipe_buf_unmap();
+          2868141.800665 |    2)   0.066 us    |          anon_pipe_buf_release();
+          2868141.800665 |    2)   0.020 us    |          generic_pipe_buf_confirm();
+          2868141.800665 |    2)   0.029 us    |          generic_pipe_buf_map();
+          2868141.800666 |    2)   0.304 us    |          pipe_iov_copy_to_user();
+          2868141.800666 |    2)   0.027 us    |          generic_pipe_buf_unmap();
+          2868141.800666 |    2)               |          anon_pipe_buf_release() {
+          2868141.800666 |    2)               |            put_page() {
+          2868141.800666 |    2)               |              __put_single_page() {
+          2868141.800667 |    2)               |                free_hot_cold_page() {
+          2868141.800667 |    2)   0.042 us    |                  free_pages_prepare();
+          2868141.800667 |    2)   0.086 us    |                  get_pageblock_flags_mask();
+          2868141.800667 |    2)               |                  free_pcppages_bulk() {
+          2868141.800667 |    2)   0.042 us    |                    _raw_spin_lock();
+          2868141.800668 |    2)   0.042 us    |                    get_pageblock_flags_mask();
+          2868141.800668 |    2)   0.019 us    |                    __mod_zone_page_state();
+          2868141.800668 |    2)   0.043 us    |                    get_pageblock_flags_mask();
+          2868141.800668 |    2)   0.020 us    |                    __mod_zone_page_state();
+          2868141.800669 |    2)   0.042 us    |                    get_pageblock_flags_mask();
+          2868141.800669 |    2)   0.020 us    |                    __mod_zone_page_state();
+          2868141.800669 |    2)   0.028 us    |                    get_pageblock_flags_mask();
+          2868141.800670 |    2)   0.029 us    |                    __mod_zone_page_state();
+          2868141.800670 |    2)   0.029 us    |                    get_pageblock_flags_mask();
+          2868141.800670 |    2)   0.028 us    |                    __mod_zone_page_state();
+          2868141.800670 |    2)   0.042 us    |                    get_pageblock_flags_mask();
+          2868141.800671 |    2)   0.028 us    |                    __mod_zone_page_state();
+          2868141.800671 |    2)   0.027 us    |                    get_pageblock_flags_mask();
+          2868141.800671 |    2)   0.020 us    |                    __mod_zone_page_state();
+          2868141.800671 |    2)   0.043 us    |                    get_pageblock_flags_mask();
+          2868141.800671 |    2)   0.029 us    |                    __mod_zone_page_state();
+          ``````````````````````````````````````````
+
+          This is output about function graph of specific threads in function mode.    
+          User can analyze function calls in kernel mode.    
 
 
    3.  Top mode [top option]    
@@ -818,6 +881,39 @@ $ guider.py -h -a
           This is output about stacks of threads in top mode.    
           User can analyze stacks of threads.    
 
+      +  Memory Info [top -e m option]    
+          ``````````````````````````````````````````
+       [Top Info] [Time: 2871726.780] [Interval: 1.0] [Ctxt: 3184] [Fork: 0] [IRQ: 1136] [Core: 12] [Task: 349/830] [RAM: 64374] [Swap: 65477] [Unit: %/MB/NR]
+       ==========================================================================================================================================================
+         ID   | CPU (Usr/Ker/Blk/IRQ)| Mem (Free/Anon/File/Slab)| Swap (Used/ InOut )| Reclaim  | BlkRW | NrFlt | NrBlk | NrSIRQ  | NrMlk | NrDrt  |   NetIO    |
+       ----------------------------------------------------------------------------------------------------------------------------------------------------------
+       Total  |  8 %( 8 / 0 / 0 / 0 )|46126(-11 / 0  / 10 / 0  )| 481  ( 0  /  0/0  )|   0/0    |  0/0  |   0   |   0   |   350   |  13   |  3548  |   0K/0K    |
+       ==========================================================================================================================================================
+           Process      ( ID  / Pid / Nr / Pri)| CPU(Usr/Ker/Dly)|  Mem(RSS/Txt/Shr/Swp)| Blk( RD / WR /NrFlt)| Yld | Prmt | FD | LifeTime|    SignalHandler    |
+       ----------------------------------------------------------------------------------------------------------------------------------------------------------
+                   gzip (21266/21265/   1/C  0)|  98( 98/  0/  -)|   11(  0/  0/  0/  0)|   0(   -/   -/    0)|    -|     -|  64|  0: 1:36|      181805001      |
+                                    (1)[STACK] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:  20K / NONE:   0K
+                                     (6)[FILE] | SIZE:  10M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:  68K / NONE:8184K
+                                      (2)[ETC] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:   0K / NONE:   0K
+                                     (8)[ANON] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT: 376K / NONE:   0K
+       ----------------------------------------------------------------------------------------------------------------------------------------------------------
+               synergyc ( 3602/    1/   3/C  0)|  16( 16/  0/  -)|  285(152/  0/  1/  0)|   0(   -/   -/    0)|    -|     -|  64|797:41: 2|      180000200      |
+                                    (3)[STACK] | SIZE:  16M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:  28K / NONE:   0K
+                                    (20)[FILE] | SIZE:  47M / RSS:   1M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT: 116K / NONE:  35M
+                                      (2)[ETC] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:   0K / NONE:   0K
+                                    (13)[ANON] | SIZE: 221M / RSS: 151M / PSS: 151M / SWAP:   0M / HUGE: 150M / LOCK:   0K / SDRT:   0K / PDRT: 151M / NONE:  51M
+       ----------------------------------------------------------------------------------------------------------------------------------------------------------
+                    tar (21265/21262/   1/C  0)|   2(  0/  2/  -)|   25(  1/  0/  1/  0)|   0(   -/   -/    0)|    -|     -|  64|  0: 1:36|      180000000      |
+                                    (1)[STACK] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:  24K / NONE:   0K
+                                    (11)[FILE] | SIZE:  24M / RSS:   1M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT: 104K / NONE:  15M
+                                      (2)[ETC] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT:   0K / NONE:   0K
+                                     (9)[ANON] | SIZE:   0M / RSS:   0M / PSS:   0M / SWAP:   0M / HUGE:   0M / LOCK:   0K / SDRT:   0K / PDRT: 288K / NONE:   0K
+       ----------------------------------------------------------------------------------------------------------------------------------------------------------
+          ``````````````````````````````````````````
+
+          This is output about memory details of processes in top mode.    
+          User can analyze memory details of processes.    
+
       +  Summary Info [top -o option]    
           ``````````````````````````````````````````
           [Top Summary Info]
@@ -950,6 +1046,61 @@ $ guider.py -h -a
 
           This is output about summarized resource usage of system profiled in top mode.    
           User can analyze summarized resource usage of system.    
+
+      +  Report Info [top -e r -j option]    
+          ``````````````````````````````````````````
+          {
+            "task": {
+              "nrThread": 836,
+              "nrBlocked": 3,
+              "nrCtx": 7466,
+              "nrProc": 355
+            },
+            "mem": {
+              "anonDiff": 7,
+              "slabDiff": 7,
+              "free": 40103,
+              "anon": 2843,
+              "dirty": 443,
+              "file": 19713,
+              "freeDiff": -15,
+              "total": 64374,
+              "slab": 734,
+              "fileDiff": 0
+            },
+            "system": {
+              "nrSoftIrq": 603,
+              "uptime": 2872587.2,
+              "interval": 1.0100000002421439,
+              "pid": 22424,
+              "nrIrq": 1322
+            },
+            "event": {},
+            "swap": {
+              "usage": 481,
+              "drReclaim": 0,
+              "total": 65477,
+              "usageDiff": 0,
+              "bgReclaim": 0
+            },
+            "cpu": {
+              "kernel": 2,
+              "nrCore": 12,
+              "total": 3,
+              "user": 1,
+              "irq": 0
+            },
+            "block": {
+              "read": 0,
+              "ioWait": 3,
+              "write": 34,
+              "nrFault": 0
+            }
+          }
+          ``````````````````````````````````````````
+
+          This is output about report file as json format in top mode.    
+          User can analyze resource usage and event of system.    
 
       +  Image Info [top -I guider.out -e g option]    
           ![guider_top_graph](https://cloud.githubusercontent.com/assets/15862689/23285445/a03e0bf0-fa74-11e6-9f5a-872a3f10fe48.png)    
