@@ -405,7 +405,7 @@ $ guider.py -h -a
                    hrtimer_cancel            1.438559             Xorg( 1636) hrtimer=ffff880fc4abd938
           ``````````````````````````````````````````
 
-          This is output about custom event info in thread mode.    
+          This is output about custom event in thread mode.    
           User can analyze ftrace tracing points.    
 
       +  Preemption Info [-p option]    
@@ -516,7 +516,7 @@ $ guider.py -h -a
           ----------------------------------------------------------------------------------------------------------------------------------------------------------
           ``````````````````````````````````````````
 
-          This is output about user event info in thread mode.    
+          This is output about user event in thread mode.    
           User can analyze user-level function call events.    
 
 
@@ -555,7 +555,7 @@ $ guider.py -h -a
                         open                 EXIT   0.004226           guider(15403)            do_sys_open          -  1>"/sys/kernel/debug/tracing/events/signal/enable"
           ``````````````````````````````````````````
 
-          This is output about kernel event info in thread mode.    
+          This is output about kernel event in thread mode.    
           User can analyze kernel-level function call events.    
 
       +  Dependency Info [-D option]    
