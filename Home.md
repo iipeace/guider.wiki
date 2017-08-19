@@ -1,6 +1,42 @@
 Welcome to guider wiki!
 
 
+- Contents
+``````````````````````````````````````````
+1. What is guider?
+2. How to use
+3. Options
+4. Mode
+- Thread mode
+	Interval Info
+	Graph Info
+	Syscall Info
+	Module Info
+	Custom Event Info
+	Preemption Info
+	Signal Info
+	User Event Info
+	Kernel Event Info
+	Dependency Info
+- Function Mode
+	CPU Info
+	Memory Info
+	Heap Info
+	Block Info
+	Kernel Event Info
+	Function Graph Info
+- Top Mode
+	File Info
+	Stack Info
+	Memory Info
+	Summary Info
+	Report Info
+	Image Info
+- File Mode
+- System Mode
+``````````````````````````````````````````
+
+
 
 - What is guider?
 ``````````````````````````````````````````
@@ -492,7 +528,7 @@ $ guider.py -h -a
 
           This is output about signal traffic in thread mode.    
 
-      +  User event Info [-U option]    
+      +  User Event Info [-U option]    
           ``````````````````````````````````````````
           [Thread USER Event Info]
           ==========================================================================================================================================================
@@ -520,7 +556,7 @@ $ guider.py -h -a
           User can analyze user-level function call events.    
 
 
-      +  Kernel event Info [-K option]    
+      +  Kernel Event Info [-K option]    
           ``````````````````````````````````````````
           [Thread KERNEL Event Info]
           ==========================================================================================================================================================
