@@ -33,7 +33,10 @@ Welcome to guider wiki!
 	Report Info
 	Image Info
 - File Mode
+	Process Info
+	File Info
 - System Mode
+	To do
 ``````````````````````````````````````````
 
 
