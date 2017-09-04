@@ -7,7 +7,7 @@ Welcome to guider wiki!
 2. How to use
 3. Options
 4. Mode
-- Thread mode
+   - Thread mode
 	Interval Info
 	Graph Info
 	Syscall Info
@@ -18,24 +18,24 @@ Welcome to guider wiki!
 	User Event Info
 	Kernel Event Info
 	Dependency Info
-- Function Mode
+   - Function Mode
 	CPU Info
 	Memory Info
 	Heap Info
 	Block Info
 	Kernel Event Info
 	Function Graph Info
-- Top Mode
+   - Top Mode
 	File Info
 	Stack Info
 	Memory Info
 	Summary Info
 	Report Info
 	Image Info
-- File Mode
+   - File Mode
 	Process Info
 	File Info
-- System Mode
+   - System Mode
 	To do
 ``````````````````````````````````````````
 
