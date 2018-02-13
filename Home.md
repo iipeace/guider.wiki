@@ -15,15 +15,16 @@ Welcome to guider wiki!
 	Custom Event Info
 	Preemption Info
 	Signal Info
-	User Event Info
-	Kernel Event Info
+        Lock Info
+	Custom Event Info
 	Dependency Info
    - Function Mode
 	CPU Info
-	Memory Info
+	Page Info
 	Heap Info
 	Block Info
-	Kernel Event Info
+        Lock Info
+	Custom Event Info
 	Function Graph Info
    - Top Mode
 	File Info
@@ -36,7 +37,7 @@ Welcome to guider wiki!
 	Process Info
 	File Info
    - System Mode
-	To do
+	System Info
 ``````````````````````````````````````````
 
 
@@ -81,62 +82,54 @@ $ guider.py -h -a
 
 - Options
 ``````````````````````````````````````````
-[record mode]
-    top        [top]
-    record     [thread]
-    record -y  [system]
-    record -f  [function]
-    record -F  [file]
-    view       [page]
-[control mode]
-    list
-    start|stop|send [pid]
-[record options]
+[record]
     -e  [enable_optionsPerMode:bellowCharacters]
           [function] {m(em)|b(lock)|h(eap)|p(ipe)|g(raph)}
-          [thread]   {m(em)|b(lock)|i(rq)|l(og)|n(et)|p(ipe)|r(eset)|g(raph)|f(utex)}
-          [top]      {t(hread)|d(isk)|w(fc)|W(chan)|s(tack)|m(em)|I(mage)|g(raph)|r(eport)|f(ile)}
+          [thread]   {m(em)|b(lock)|i(rq)|l(ock)|n(et)|p(ipe)|r(eset)|g(raph)|f(utex)}
+          [top]      {t(hread)|b(lock)|wf(c)|W(chan)|s(tack)|m(em)|w(ss)|P(erf)|G(pu)|
+                  I(mage)|g(raph)|r(eport)|R(file)|f(ile)}
     -d  [disable_optionsPerMode:bellowCharacters]
-          [thread]   {c(pu)}
-          [function] {c(pu)|u(ser)}
-          [top]      {r(ss)|v(ss)}
-    -s  [save_traceData:dir/file]
-    -S  [sort_output:c(pu)/m(em)/b(lock)/w(fc)/p(id)/n(ew)/r(untime)]
-    -u  [run_inBackground]
+          [thread]   {c(pu)} 
+          [function] {c(pu)|u(ser)} 
+          [top]      {r(ss)|v(ss)|p(rint)|P(erf)}
+    -s  [save_traceData:path]
+    -S  [sort_output:c(pu)/m(em)/b(lock)/w(fc)/p(id)/n(ew)/r(untime)/f(ile)]
+    -u  [run_inBackground] 
     -W  [wait_forSignal]
-    -R  [record_repeatedly:interval,count]
+    -R  [record_repeatedly:{interval,}count]
     -b  [set_bufferSize:kb]
     -D  [trace_threadDependency]
     -t  [trace_syscall:syscalls]
     -T  [set_fontPath]
-    -H  [set_functionDepth]
-    -j  [set_reportPath:dir]
+    -j  [set_reportPath:path] 
     -U  [set_userEvent:name:func|addr:file]
     -K  [set_kernelEvent:name:func|addr{:%reg/argtype:rettype}]
     -C  [set_commandScriptPath:file]
     -w  [set_customRecordCommand:BEFORE|AFTER|STOP:file:value]
-    -x  [set_addressForLocalServer:{ip:}port]
+    -x  [set_addressForLocalServer:{ip:port}]
     -X  [set_requestToRemoteServer:{req@ip:port}]
     -N  [set_addressForReport:req@ip:port]
     -n  [set_addressForPrint:ip:port]
     -m  [set_objdumpPath:file]
-[analysis options]
-    -o  [save_outputData:dir]
-    -P  [group_perProcessBasis]
+[analysis]
+    -o  [save_outputData:path]
+    -P  [group_perProcessBasis] 
     -p  [show_preemptInfo:tids]
     -l  [set_addr2linePath:files]
     -r  [set_targetRootPath:dir]
     -I  [set_inputValue:file|addr]
     -q  [configure_taskList]
     -L  [convert_textToImage]
-[common options]
+[common]
     -a  [show_allInfo]
-    -Q  [print_allRows]
+    -Q  [print_allRowsInaStream]
     -i  [set_interval:sec]
-    -g  [set_filter:comms|tids{:file}]
-    -A  [set_arch:arm|x86|x64]
+    -g  [set_filter:comms|tids{:files}]
+    -A  [set_arch:arm|aarch64|x86|x64]
     -c  [set_customEvent:event:filter]
     -E  [set_errorLogPath:file]
+    -H  [set_functionDepth]
+    -Y  [set_schedPriority:policy:prio{:pid}]
     -v  [verbose]
 ``````````````````````````````````````````
 >>>
