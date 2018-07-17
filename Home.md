@@ -64,13 +64,14 @@ Guider pursues characteristics as bellow.
 >3. Provides all features: enough functions for experiment and analysis
 >4. Report in detail: show as much information as possible
 
-
 Documents and links are available.
 - [Examples](https://github.com/iipeace/guider/files/1149974/guider_20170715.pdf)
 - [Tutorial](http://events.linuxfoundation.org/sites/events/files/slides/guider_20170715.pdf)
 - [GENIVI](https://at.projects.genivi.org/wiki/display/PROJ/Projects+Home)
-``````````````````````````````````````````
 
+The features of Guider are as follows.
+``````````````````````````````````````````
+![guider_mindmap](https://user-images.githubusercontent.com/15862689/42793164-d69a8f1e-89b3-11e8-974f-eb89998fc601.png)
 
 
 How to use
@@ -399,11 +400,6 @@ Examples
         # ./guider.py cpulimit 1234:40, 5678:10 -e t
 ```
 >>>
-
-
-- Features
-![guider_mindmap](https://user-images.githubusercontent.com/15862689/42793164-d69a8f1e-89b3-11e8-974f-eb89998fc601.png)
-
 
 - Mode
 
