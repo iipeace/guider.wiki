@@ -44,14 +44,26 @@ Welcome to guider wiki!
 
 - What is guider?
 ``````````````````````````````````````````
+<pre><code>
+                _      _
+   __ _  _   _ (_)  __| |   
+  / _` || | | || | / _` | / _ \| '__|   
+ | (_| || |_| || || (_| ||  __/| |   
+  \__, | \__,_||_| \__,_| \___||_|   
+   |___/   
+
+</pre></code>
+
 Do you struggle to improve system performance or to find root cause that makes system abnormal?   
 Guider is made to measure amount of system resource usage and to trace system behavior.   
 You can analyze your performance issues effectively with this tool.   
 
-Guider pursues three characteristics as bellow.
-1. easy to use: just run without installation or setting
-2. measure correctly: time in ms, size in MB
-3. integrate features: show as much information as possible
+Guider pursues characteristics as bellow.
+>1. Easy to use: just run without any setting and package installation
+>2. Measure correctly: count, time in from us, size in from byte
+>3. Provides all features: enough functions for experiment and analysis
+>4. Report in detail: show as much information as possible
+
 
 Documents and links are available.
 - [Examples](https://github.com/iipeace/guider/files/1149974/guider_20170715.pdf)
@@ -61,78 +73,336 @@ Documents and links are available.
 
 
 
-- How to use
-``````````````````````````````````````````
-Input command as bellow to start accurate tracing in thread mode
-# guider.py record 
+How to use
+=======
 
-Input "Ctrl + c" key to finish tracing
+```
+Input a command as bellow to start tracing for all threads.
+    # guider.py record -a
+And input 'Ctrl + c' on keyboard to finish tracing.
 
-Input command as bellow to start realtime monitoring in top mode
-$ guider.py top 
+Input a command as bellow to start monitoring for all processes.
+    $ guider.py top -a
+And Input 'Ctrl + c' on keyboard to finish monitoring.
 
-Input "Ctrl + c" key to finish monitoring 
+Input a command as bellow to see more instructions.
+    $ guider.py -h
 
-Input command as bellow to see more examples
-$ guider.py -h -a
-``````````````````````````````````````````
+Visit a bellow link to see output of guider.
+- https://github.com/iipeace/guider/wiki
+```
 
 
+Requirement
+=======
+
+```
+- linux kernel (>= 2.6)
+- python (>= 2.7)
+```
 
 
-- Options
-``````````````````````````````````````````
-[record]
-    -e  [enable_optionsPerMode:bellowCharacters]
-          [function] {m(em)|b(lock)|h(eap)|p(ipe)|g(raph)}
-          [thread]   {m(em)|b(lock)|i(rq)|l(ock)|n(et)|p(ipe)|r(eset)|g(raph)|f(utex)}
-          [top]      {t(hread)|b(lock)|wf(c)|W(chan)|s(tack)|m(em)|w(ss)|P(erf)|G(pu)|
-                  I(mage)|g(raph)|r(eport)|R(file)|f(ile)}
-    -d  [disable_optionsPerMode:bellowCharacters]
-          [thread]   {c(pu)} 
-          [function] {c(pu)|u(ser)} 
-          [top]      {r(ss)|v(ss)|p(rint)|P(erf)}
-    -s  [save_traceData:path]
-    -S  [sort_output:c(pu)/m(em)/b(lock)/w(fc)/p(id)/n(ew)/r(untime)/f(ile)]
-    -u  [run_inBackground] 
-    -W  [wait_forSignal]
-    -R  [record_repeatedly:{interval,}count]
-    -b  [set_bufferSize:kb]
-    -D  [trace_threadDependency]
-    -t  [trace_syscall:syscalls]
-    -T  [set_fontPath]
-    -j  [set_reportPath:path] 
-    -U  [set_userEvent:name:func|addr:file]
-    -K  [set_kernelEvent:name:func|addr{:%reg/argtype:rettype}]
-    -C  [set_commandScriptPath:file]
-    -w  [set_customRecordCommand:BEFORE|AFTER|STOP:file:value]
-    -x  [set_addressForLocalServer:{ip:port}]
-    -X  [set_requestToRemoteServer:{req@ip:port}]
-    -N  [set_addressForReport:req@ip:port]
-    -n  [set_addressForPrint:ip:port]
-    -m  [set_objdumpPath:file]
+Build & Installation
+=======
+
+```
+If you can run 'pip' on your system then just input a command as bellow
+    $ sudo pip install guider
+Then you can use 'guider' command
+
+Otherwise download source from https://github.com/iipeace/guider
+Then you can just run "guider.py" but it is little bit heavy 
+If you want to run guider lightly then input a command as bellow
+    # make && make install
+Then you can use 'guider' command
+```
+
+
+Kernel Configuration
+=======
+
+```
+Enable kernel options as below to take advantage of all the features
+And if CONFIG_STRICT_MEMORY_RWX is enabled then disable it
+
+CONFIG_RING_BUFFER
+CONFIG_FTRACE
+CONFIG_TRACING
+CONFIG_TRACING_SUPPORT
+CONFIG_EVENT_TRACING
+CONFIG_NOP_TRACER
+CONFIG_TRACEPOINTS
+CONFIG_DYNAMIC_FTRACE
+CONFIG_HAVE_DYNAMIC_FTRACE
+CONFIG_FTRACE_SYSCALLS
+CONFIG_HAVE_SYSCALL_TRACEPOINTS
+CONFIG_TRACE_IRQFLAGS
+CONFIG_TRACE_IRQFLAGS_SUPPORT
+
+CONFIG_STACKTRACE
+CONFIG_STACKTRACE_SUPPORT
+CONFIG_USER_STACKTRACE_SUPPORT
+CONFIG_FUNCTION_TRACER
+CONFIG_FUNCTION_GRAPH_TRACER
+CONFIG_UPROBES
+CONFIG_UPROBE_EVENT
+CONFIG_KPROBES
+CONFIG_KPROBE_EVENTS
+
+CONFIG_TASKSTATS
+CONFIG_TASK_DELAY_ACCT
+CONFIG_TASK_XACCT
+CONFIG_TASK_IO_ACCOUNTING
+CONFIG_PERF_EVENTS 
+CONFIG_HW_PERF_EVENT
+```
+
+
+Modes
+=======
+
+```
 [analysis]
-    -o  [save_outputData:path]
-    -P  [group_perProcessBasis] 
-    -p  [show_preemptInfo:tids]
-    -l  [set_addr2linePath:files]
-    -r  [set_targetRootPath:dir]
-    -I  [set_inputValue:file|addr]
+    top        [realtime]
+    record     [thread]
+    record -y  [system]
+    record -f  [function]
+    record -F  [file]
+    mem        [page]
+[control]
+    kill|setsched|cpulimit [proc]
+[communication]
+    list|start|stop|send|kill [proc]
+[convenience]
+    draw       [image]
+    event      [event]
+    threadtop  [thread]
+    filetop    [file]
+    stacktop   [stack]
+```
+
+
+Options
+=======
+
+* Use comma(,) as delimiter for multiple option values
+
+```
+[record]
+    -e  [enable_optionsPerMode - belowCharacters]
+          [function] {m(em)|b(lock)|h(eap)|l(ock)|p(ipe)|g(raph)}
+          [thread]   {m(em)|b(lock)|i(rq)|l(ock)|n(et)|p(ipe)|
+                      P(ower)|r(eset)|g(raph)}
+          [top]      {t(hread)|b(lock)|wf(c)|s(tack)|m(em)|w(ss)|
+                      P(erf)|G(pu)|i(rq)|ps(S)|u(ss)|I(mage)|a(ffinity)|
+                      g(raph)|r(eport)|R(file)|r(ss)|v(ss)|l(leak)}
+    -d  [disable_optionsPerMode - belowCharacters]
+          [thread]   {c(pu)|a(ll)}
+          [function] {c(pu)|a(ll)|u(ser)}
+          [top]      {c(pu)|p(rint)|P(erf)|W(chan)|n(net)|e(ncoding)}
+    -s  [save_traceData - path]
+    -S  [sort - c(pu)/m(em)/b(lock)/w(fc)/p(id)/n(ew)/r(untime)/f(ile)]
+    -u  [run_inBackground]
+    -W  [wait_forSignal]
+    -b  [set_bufferSize - kb]
+    -D  [trace_threadDependency]
+    -t  [trace_syscall - syscalls]
+    -T  [set_fontPath]
+    -j  [set_reportPath - path]
+    -U  [set_userEvent - name:func|addr:file]
+    -K  [set_kernelEvent - name:func|addr{:%reg/argtype:rettype}]
+    -C  [set_commandScriptPath - file]
+    -w  [set_customRecordCommand - BEFORE|AFTER|STOP:file{:value}]
+    -x  [set_addressForLocalServer - {ip:port}]
+    -X  [set_requestToRemoteServer - {req@ip:port}]
+    -N  [set_addressForReport - req@ip:port]
+    -n  [set_addressForPrint - ip:port]
+    -M  [set_objdumpPath - file]
+    -k  [set_killList - comms|tids]
+[analysis]
+    -o  [save_outputData - path]
+    -O  [set_coreFilter - cores]
+    -P  [group_perProcessBasis]
+    -p  [show_preemptInfo - tids]
+    -l  [set_addr2linePath - files]
+    -r  [set_targetRootPath - dir]
+    -I  [set_inputValue - file|addr]
     -q  [configure_taskList]
-    -L  [convert_textToImage]
+    -Z  [convert_textToImage]
+    -L  [set_graphLayout - CPU|MEM|IO{:proportion}]
+    -m  [set_terminalSize - {rows:cols}]
 [common]
     -a  [show_allInfo]
     -Q  [print_allRowsInaStream]
-    -i  [set_interval:sec]
-    -g  [set_filter:comms|tids{:files}]
-    -A  [set_arch:arm|aarch64|x86|x64]
-    -c  [set_customEvent:event:filter]
-    -E  [set_errorLogPath:file]
+    -i  [set_interval - sec]
+    -R  [set_repeatCount - {interval,}count]
+    -g  [set_filter - comms|tids{:files}]
+    -A  [set_arch - arm|aarch64|x86|x64]
+    -c  [set_customEvent - event:filter]
+    -E  [set_errorLogPath - file]
     -H  [set_functionDepth]
-    -Y  [set_schedPriority:policy:prio{:pid}]
+    -Y  [set_schedPriority - policy:prio{:pid:CONT}]
     -v  [verbose]
-``````````````````````````````````````````
+```
+
+
+Examples
+=======
+
+```
+[thread mode examples]
+    - record cpu usage of threads
+        # ./guider.py record -s .
+    - record specific resource usage of threads in background
+        # ./guider.py record -s . -e m b i -u
+    - record specific resource usage excluding cpu of threads in background
+        # ./guider.py record -s . -e m b i -d c -u
+    - record specific systemcalls of specific threads
+        # ./guider.py record -s . -t sys_read, write -g 1234
+    - record lock events of threads
+        # ./guider.py record -s . -e l
+    - record specific user function events
+        # ./guider.py record -s . -U evt1:func1:/tmp/a.out, evt2:0x1234:/tmp/b.out -M $(which objdump)
+    - record specific kernel function events
+        # ./guider.py record -s . -K evt1:func1, evt2:0x1234
+    - record specific kernel function events with register values
+        # ./guider.py record -s . -K strace32:func1:%bp/u32.%sp/s64, strace:0x1234:$stack:NONE
+    - record specific kernel function events with return value
+        # ./guider.py record -s . -K openfile:getname::**string, access:0x1234:NONE:*string
+    - excute special commands before recording
+        # ./guider.py record -s . -w BEFORE:/tmp/started:1, BEFORE:ls
+    - analyze data by expressing all possible information
+        # ./guider.py guider.dat -o . -a -i
+    - analyze data on specific interval
+        # ./guider.py guider.dat -o . -R 3
+    - analyze data including preemption info of specific threads
+        # ./guider.py guider.dat -o . -p 1234, 4567
+    - analyze specific threads that are involved in the specific processes
+        # ./guider.py guider.dat -o . -P -g 1234, 4567
+    - draw graph and chart in image file
+        # ./guider.py draw guider.dat
+
+[function mode examples]
+    - record cpu usage of functions in all threads
+        # ./guider.py record -f -s .
+    - record cpu usage of specific functions having tid bigger than 1024 in all threads
+        # ./guider.py record -f -s . -g 1024\<
+    - record specific events of functions of all threads in kernel level
+        # ./guider.py record -f -s . -d u -c sched/sched_switch
+    - record resource usage of functions of specific threads
+        # ./guider.py record -f -s . -e m b h -g 1234
+    - excute special commands before recording
+        # ./guider.py record -s . -w BEFORE:/tmp/started:1, BEFORE:ls
+    - analyze function data for all
+        # ./guider.py guider.dat -o . -r /home/target/root -l $(which arm-addr2line) -a
+    - analyze function data for only lower than 3 levels
+        # ./guider.py guider.dat -o . -r /home/target/root -l $(which arm-addr2line) -H 3
+    - record segmentation fault event of all threads
+        # ./guider.py record -f -s . -K segflt:bad_area -ep
+    - record blocking event except for cpu usage of all threads
+        # ./guider.py record -f -s . -dc -K block:schedule
+
+[top mode examples]
+    - show resource usage of processes in real-time
+        # ./guider.py top
+    - show resource usage of processes with fixed terminal size in real-time
+        # ./guider.py top -m
+    - show files opened via processes in real-time
+        # ./guider.py top -e f
+    - show specific files opened via specific processes in real-time
+        # ./guider.py top -e f -g init, lightdm : home, var
+    - show performance stats of specific processes in real-time
+        # ./guider.py top -e P -g init, lightdm
+    - show resource usage of processes by sorting memory in real-time
+        # ./guider.py top -S m
+    - show resource usage of processes by sorting file in real-time
+        # ./guider.py top -S f
+    - show resource usage of processes only 5 times in real-time
+        # ./guider.py top -R 5
+    - show resource usage of processes only 5 times per 3 sec interval in real-time
+        # ./guider.py top -R 3, 5
+    - show resource usage including block of threads per 2 sec interval in real-time
+        # ./guider.py top -e t b -i 2 -a
+    - show resource usage of specific processes/threads involved in specific process group in real-time
+        # ./guider.py top -g 1234,4567 -P
+    - record resource usage of processes and write to specific file in real-time
+        # ./guider.py top -o . -e p
+    - record and print resource usage of processes
+        # ./guider.py top -o . -Q
+    - record resource usage of processes and write to specific file in background
+        # ./guider.py top -o . -u
+    - record resource usage of processes, system status and write to specific file in background
+        # ./guider.py top -o . -e r -j . -u
+    - record resource usage of processes, system status and write to specific file if some events occur
+        # ./guider.py top -o . -e r R
+    - record resource usage of processes, system status and write to specific image
+        # ./guider.py top -o . -e r I
+    - record resource usage of processes and write to specific file when specific conditions met
+        # ./guider.py top -o . -e R
+    - excute special commands every interval
+        # ./guider.py top -w AFTER:/tmp/touched:1, AFTER:ls
+    - trace memory working set for specific processes
+        # ./guider.py top -e w -g chrome
+    - draw graph and chart in image file
+        # ./guider.py draw guider.out
+        # ./guider.py top -I guider.out -e g
+    - draw graph and chart for specific process group in image file
+        # ./guider.py draw guider.out -g chrome
+        # ./guider.py top -I guider.out -e g -g chrome
+    - draw cpu and memory graphs of specific processes in image file propotionally
+        # ./guider.py draw guider.out -g chrome -L cpu:5, mem:5
+    - draw VSS graph and chart for specific processes in image file
+        # ./guider.py draw guider.out -g chrome -e v
+    - report system status to specific server
+        # ./guider.py top -n 192.168.0.5:5555
+    - report system status to specific server if only some events occur
+        # ./guider.py top -er -N REPORT_ALWAYS@192.168.0.5:5555
+    - report system status to specific clients that asked it
+        # ./guider.py top -x 5555
+    - receive report data from server
+        # ./guider.py top -x 5555 -X
+    - set configuration file path
+        # ./guider.py top -I guider.json
+
+[file mode examples]
+    - record memory usage of files mapped to processes
+        # ./guider.py record -F -o .
+    - record memory usage of files mapped to processes each intervals
+        # ./guider.py record -F -i
+
+[etc examples]
+    - check property of specific pages
+        # ./guider.py mem -g 1234 -I 0x7abc1234-0x7abc6789
+    - convert a text fle to a image file
+        # ./guider.py guider.out -Z
+    - wait for signal
+        # ./guider.py record|top -W
+    - show guider processes running
+        # ./guider.py list
+    - send noty signal to guider processes running
+        # ./guider.py send
+        # ./guider.py kill
+    - send stop signal to guider processes running
+        # ./guider.py stop
+    - send specific signals to specific processes running
+        # ./guider.py send -9 1234, 4567
+        # ./guider.py kill -9 1234, 4567
+    - change priority of task
+        # ./guider.py setsched c:-19, r:90:1217, i:0:1209
+    - change priority of tasks in a group
+        # ./guider.py setsched c:-19, r:90:1217 -P
+    - update priority of tasks continuously
+        # ./guider.py top -Y r:90:task:ALL
+    - limit cpu usage of specific processes
+        # ./guider.py cpulimit 1234:40, 5678:10
+    - limit cpu usage of specific threads
+        # ./guider.py cpulimit 1234:40, 5678:10 -e t
+```
 >>>
+
+
+- Features
+![guider_mindmap](https://user-images.githubusercontent.com/15862689/42793164-d69a8f1e-89b3-11e8-974f-eb89998fc601.png)
 
 
 - Mode
